@@ -1,0 +1,338 @@
+.slide {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 51%) minmax(0, 49%);
+  width: 100%;
+  min-height: 650px;
+  overflow: hidden;
+  color: #003f43;
+  background: #faf9f5 url('/technicians/jamie/03_jamie_background_desktop.webp') center / 100% 100% no-repeat;
+}
+
+.left { position: relative; min-width: 0; min-height: 650px; }
+.headline {
+  position: absolute;
+  z-index: 3;
+  left: clamp(22px, 3.3vw, 58px);
+  top: 15%;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 700;
+  font-size: clamp(2.8rem, 4.25vw, 4.8rem);
+  letter-spacing: -.055em;
+  line-height: .96;
+  text-shadow: 0 2px 9px #fffcf8b0;
+}
+.headline em { color: #e65e20; font-weight: 700; }
+.portrait {
+  position: absolute;
+  z-index: 2;
+  left: 18%;
+  bottom: 0;
+  width: 100%;
+  height: 76%;
+  pointer-events: none;
+}
+.portraitImage {
+  object-fit: contain;
+  object-position: center bottom;
+  filter: drop-shadow(0 13px 17px #0a3e3b24);
+}
+.nameplate {
+  position: absolute;
+  z-index: 5;
+  left: clamp(17px, 3.3vw, 55px);
+  bottom: 17%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: min(375px, 62%);
+  min-height: 82px;
+  padding: 10px 16px;
+  border: 1px solid #fff;
+  border-radius: 999px;
+  background: #fffdf8f5;
+  box-shadow: 0 10px 28px #1244482c;
+  text-align: left;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.nameplate:hover { transform: translateY(-2px); box-shadow: 0 15px 32px #12444835; }
+.nameIcon { width: 58px; height: 58px; flex: 0 0 auto; }
+.nameContent { display: flex; min-width: 0; flex-direction: column; }
+.nameContent strong { font: 700 clamp(1.7rem, 2.4vw, 2.5rem)/1.05 Georgia, 'Times New Roman', serif; }
+.nameContent span { margin-top: 5px; font: italic 500 clamp(.75rem, 1.04vw, .96rem)/1.25 Arial, Helvetica, sans-serif; }
+.pawDecor { position: absolute; z-index: 4; left: 4%; bottom: 2.5%; width: 37%; height: auto; pointer-events: none; }
+
+.right {
+  position: relative;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  min-width: 0;
+  padding: 22px clamp(16px, 2.25vw, 40px) 24px clamp(10px, 1.75vw, 28px);
+}
+.desktopNav { display: block; }
+.mobileNav { display: none; }
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 91px;
+  padding: 9px 15px;
+  border: 1px solid #e9efea;
+  border-radius: 999px;
+  background: #fffffff5;
+  box-shadow: 0 6px 22px #0b41432a;
+}
+.arrow { flex: 0 0 52px; display: grid; place-items: center; padding: 0; border: 0; background: none; border-radius: 50%; cursor: pointer; }
+.arrow img { width: 52px; height: 52px; }
+.arrow:hover { transform: translateY(-2px); }
+.nameplate:focus-visible, .arrow:focus-visible, .dot:focus-visible { outline: 3px solid #e65e20; outline-offset: 3px; }
+.navCenter { display: flex; flex-direction: column; align-items: center; gap: 5px; min-width: 0; text-align: center; }
+.navTitle { margin: 0; font: 800 clamp(.85rem, 1.2vw, 1.15rem)/1.2 Arial, Helvetica, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+.dots { display: flex; justify-content: center; gap: 9px; }
+.dot { width: 11px; height: 11px; padding: 0; border: 0; border-radius: 50%; background: #cccfcf; cursor: pointer; }
+.dotActive { background: #e65e20; }
+.counter { margin: 0; font: 700 clamp(.9rem, 1.25vw, 1.3rem)/1.15 Arial, Helvetica, sans-serif; letter-spacing: .035em; font-variant-numeric: tabular-nums; }
+.cards { display: flex; flex: 1; flex-direction: column; justify-content: space-between; gap: 10px; min-width: 0; }
+.card {
+  display: grid;
+  grid-template-columns: 71px minmax(0,1fr);
+  align-items: center;
+  gap: 15px;
+  min-height: 100px;
+  padding: 12px 16px;
+  border: 1px solid #ffffffd9;
+  border-radius: 25px;
+  background: #fffffff2;
+  box-shadow: 0 7px 19px #103c4021;
+}
+.cardIcon { width: 70px; height: 70px; object-fit: contain; }
+.card p, .card blockquote {
+  margin: 0;
+  padding-left: 14px;
+  border-left: 2px solid #0e6b69;
+  color: #182c30;
+  font: 400 clamp(.88rem, 1.035vw, 1.05rem)/1.38 Arial, Helvetica, sans-serif;
+  overflow-wrap: break-word;
+}
+.card p strong { font-weight: 800; color: #003f43; }
+.quote { background: #fff0e4f2; }
+.quote blockquote { border-color: #e65e20; color: #003f43; font-size: clamp(1.05rem, 1.4vw, 1.4rem); font-weight: 750; font-style: italic; }
+
+@media (min-width: 1024px) and (max-width: 1280px) {
+  .slide, .left { min-height: 715px; }
+  .headline { font-size: clamp(2.5rem, 3.7vw, 3.7rem); }
+  .portrait { left: 14%; height: 70%; }
+  .nameplate { width: min(330px, 70%); }
+  .right { padding: 20px 15px 20px 10px; gap: 12px; }
+  .card { grid-template-columns: 60px minmax(0,1fr); gap: 10px; padding: 10px 12px; }
+  .cardIcon { width: 60px; height: 60px; }
+  .card p { font-size: .87rem; }
+}
+
+@media (max-width: 1023px) {
+  .slide { display: flex; flex-direction: column; min-height: 0; background: #f8f9f3 url('/technicians/jamie/03_jamie_background_mobile.webp') center top / 100% auto no-repeat; }
+  .mobileNav { position: relative; z-index: 9; display: block; margin: 15px auto 0; width: min(590px, calc(100% - 30px)); }
+  .desktopNav { display: none; }
+  .left { min-height: clamp(490px, 70vw, 680px); }
+  .headline { top: 11%; left: 6%; font-size: clamp(2.7rem, 6vw, 4rem); }
+  .portrait { height: 77%; left: 12%; width: 90%; }
+  .nameplate { bottom: 8%; left: 5%; width: min(360px, 67%); }
+  .pawDecor { width: 30%; bottom: 1%; }
+  .right { padding: 15px clamp(16px, 4vw, 45px) 30px; background: #fffcf9ed; }
+  .cards { width: min(100%, 730px); margin: 0 auto; gap: 12px; }
+  .card { grid-template-columns: 74px minmax(0,1fr); padding: 15px; }
+  .cardIcon { width: 70px; height: 70px; }
+  .card p, .card blockquote { font-size: clamp(.94rem, 1.8vw, 1.08rem); line-height: 1.5; }
+}
+
+@media (max-width: 639px) {
+  .mobileNav { width: calc(100% - 20px); margin-top: 10px; }
+  .navigation { gap: 6px; min-height: 67px; padding: 6px 9px; }
+  .arrow { flex-basis: 43px; }
+  .arrow img { width: 43px; height: 43px; }
+  .navTitle { font-size: clamp(.66rem, 2.65vw, .83rem); letter-spacing: .08em; }
+  .counter { font-size: .87rem; }
+  .dots { gap: 7px; }
+  .dot { width: 9px; height: 9px; }
+  .left { min-height: clamp(410px, 133vw, 565px); }
+  .headline { top: 11%; left: 5%; font-size: clamp(2.1rem, 8.45vw, 3.2rem); }
+  .portrait { left: 7%; height: 71%; width: 104%; bottom: 0; }
+  .nameplate { left: 4%; bottom: 9%; width: min(280px, 81%); min-height: 68px; padding: 9px 12px; gap: 9px; }
+  .nameIcon { width: 44px; height: 44px; }
+  .nameContent strong { font-size: 1.45rem; }
+  .nameContent span { font-size: .76rem; }
+  .pawDecor { width: 30%; }
+  .right { padding: 13px 11px 24px; }
+  .cards { gap: 10px; }
+  .card { grid-template-columns: 48px minmax(0,1fr); gap: 9px; padding: 11px 10px; border-radius: 20px; }
+  .cardIcon { width: 48px; height: 48px; }
+  .card p, .card blockquote { padding-left: 10px; font-size: .88rem; line-height: 1.45; }
+  .quote blockquote { font-size: .96rem; line-height: 1.37; }
+}
+
+@media (max-width: 355px) {
+  .headline { font-size: 1.9rem; }
+  .nameplate { width: 87%; }
+  .card { grid-template-columns: 43px minmax(0,1fr); gap: 7px; }
+  .cardIcon { width: 43px; height: 43px; }
+  .card p { font-size: .83rem; }
+}
+@media (prefers-reduced-motion: reduce) { .nameplate, .arrow { transition: none; } }
+
+
+/* Approved Jamie phone-specific slider cover. Desktop and tablet remain unchanged. */
+.phoneCover { display: none; }
+
+@media (max-width: 639px) {
+  .slide { display: block; min-height: 0; background: #fff9f4; }
+  .slide > .mobileNav,
+  .slide > .left,
+  .slide > .right { display: none; }
+
+  .phoneCover {
+    position: relative;
+    isolation: isolate;
+    display: block;
+    min-width: 0;
+    width: 100%;
+    height: clamp(660px, 189vw, 790px);
+    overflow: hidden;
+    background: #fffbf6 url('/technicians/jamie/03_jamie_mobile_background_approved.webp') center top / 100% 100% no-repeat;
+  }
+
+  .phoneCoverNavigation {
+    position: absolute;
+    z-index: 10;
+    top: 11px;
+    right: 10px;
+    left: 10px;
+  }
+  .phoneCoverNavigation .navigation { min-height: 69px; padding: 7px 9px; gap: 6px; }
+  .phoneCoverNavigation .navTitle { font-size: clamp(.62rem, 2.8vw, .84rem); letter-spacing: .085em; }
+  .phoneCoverNavigation .counter { font-size: .87rem; }
+  .phoneCoverNavigation .arrow { flex-basis: 43px; }
+  .phoneCoverNavigation .arrow img { width: 43px; height: 43px; }
+  .phoneCoverNavigation .dots { gap: 7px; }
+  .phoneCoverNavigation .dot { width: 9px; height: 9px; }
+
+  .phoneCoverIntroduction {
+    position: absolute;
+    z-index: 6;
+    top: 130px;
+    right: 9px;
+    left: 9px;
+    text-align: center;
+    pointer-events: none;
+  }
+  .phoneCoverHeading {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    margin: 0;
+    color: #06464b;
+    font: italic 700 clamp(1.88rem, 8.1vw, 2.5rem)/1.04 var(--vet-font-editorial), Georgia, 'Times New Roman', serif;
+    letter-spacing: -.047em;
+    text-shadow: 0 2px 10px rgba(255,255,255,.92);
+  }
+  .phoneCoverHeading em { font-weight: inherit; color: #e65e20; }
+  .phoneHeadingSwoosh {
+    display: block;
+    width: min(48%, 183px);
+    height: 8px;
+    margin: 8px 7% 0 auto;
+    border-top: 4px solid #e65e20;
+    border-radius: 95% 50% 0 0;
+    transform: rotate(-4deg);
+  }
+  .phoneCoverSupport {
+    max-width: 340px;
+    margin: 10px auto 0;
+    color: #153239;
+    font: 500 clamp(.87rem, 3.65vw, 1rem)/1.43 Arial, Helvetica, sans-serif;
+    text-shadow: 0 1px 6px rgba(255,255,255,.8);
+  }
+
+  .phoneCoverPortrait {
+    position: absolute;
+    z-index: 4;
+    bottom: 41px;
+    left: 50%;
+    width: clamp(450px, 130%, 620px);
+    max-width: none;
+    height: auto;
+    transform: translateX(-50%);
+    object-fit: contain;
+    object-position: bottom center;
+    filter: drop-shadow(0 12px 14px rgba(11,56,59,.12));
+    pointer-events: none;
+  }
+
+  .phoneCoverCard {
+    position: absolute;
+    z-index: 9;
+    right: 11px;
+    bottom: 30px;
+    left: 11px;
+    display: grid;
+    grid-template-columns: 51px minmax(0, 1fr) 42px;
+    align-items: center;
+    gap: 9px;
+    min-height: 105px;
+    padding: 11px;
+    border: 1px solid rgba(255,255,255,.98);
+    border-radius: 26px;
+    background: rgba(255,253,249,.97);
+    box-shadow: 0 13px 27px rgba(5,56,58,.2);
+    color: #073e41;
+    text-align: left;
+    cursor: pointer;
+  }
+  .phoneCoverCard:focus-visible { outline: 3px solid #e65e20; outline-offset: 3px; }
+  .phoneCoverPaw { width: 50px; height: 50px; object-fit: contain; }
+  .phoneCoverCardText { display: flex; flex-direction: column; min-width: 0; gap: 2px; }
+  .phoneCoverCardText > strong {
+    font: 700 clamp(1.65rem, 7vw, 2.03rem)/1.06 var(--vet-font-editorial), Georgia, 'Times New Roman', serif;
+  }
+  .phoneCoverCardText > span:nth-child(2) {
+    font: italic 500 clamp(.75rem, 3.15vw, .91rem)/1.24 Arial, Helvetica, sans-serif;
+  }
+  .phoneCoverLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 5px;
+    color: #0e6b69;
+    font: 800 .79rem/1.25 Arial, Helvetica, sans-serif;
+  }
+  .phoneCoverArrow {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #e65e20;
+    color: #fff;
+    box-shadow: 0 5px 12px rgba(230,94,32,.22);
+  }
+}
+
+@media (max-width: 355px) {
+  .phoneCover { height: 660px; }
+  .phoneCoverNavigation { right: 8px; left: 8px; }
+  .phoneCoverIntroduction { top: 125px; }
+  .phoneCoverHeading { font-size: 1.78rem; }
+  .phoneCoverSupport { font-size: .85rem; }
+  .phoneCoverCard { right: 9px; left: 9px; grid-template-columns: 43px minmax(0,1fr) 39px; gap: 7px; padding: 9px; }
+  .phoneCoverPaw { width: 42px; height: 42px; }
+  .phoneCoverCardText > strong { font-size: 1.62rem; }
+  .phoneCoverCardText > span:nth-child(2) { font-size: .72rem; }
+  .phoneCoverArrow { width: 39px; height: 39px; }
+}

@@ -1,0 +1,92 @@
+body,
+button,
+input,
+select,
+textarea,
+optgroup {
+  font-family: var(--font-lora), Georgia, serif;
+}
+
+body {
+  color: var(--vet-body);
+}
+
+/* Vetifaction global editorial type system */
+h1,
+h2,
+.font-display {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+h3,
+h4,
+h5,
+h6,
+.font-subheading {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(3rem, 7vw, 5.8rem);
+  line-height: .94;
+  letter-spacing: -.035em;
+}
+
+h2 {
+  font-size: clamp(2.35rem, 4.5vw, 4.25rem);
+  line-height: .98;
+  letter-spacing: -.028em;
+}
+
+h3 {
+  font-size: clamp(1.45rem, 2.2vw, 2.1rem);
+  line-height: 1.08;
+  letter-spacing: -.01em;
+}
+
+h4,
+h5,
+h6 {
+  line-height: 1.15;
+  letter-spacing: .005em;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* Default premium rule for editorial section introductions. */
+.vet-section-header {
+  width: min(100%, 56rem);
+  margin-inline: auto;
+  text-align: center;
+}
+
+.vet-section-title {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.vet-section-copy {
+  width: min(100%, 48rem);
+  margin-inline: auto;
+  text-align: center;
+}
+
+.vet-subheading {
+  font-family: var(--font-cormorant), Georgia, serif;
+  letter-spacing: .01em;
+}
+
+/* Operational UI remains left aligned for speed and readability. */
+.vet-operational-ui,
+.vet-operational-ui input,
+.vet-operational-ui textarea,
+.vet-operational-ui select,
+.vet-operational-ui table {
+  text-align: left;
+}

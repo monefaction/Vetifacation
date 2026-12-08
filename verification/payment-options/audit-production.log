@@ -1,0 +1,17 @@
+(node:111) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+> vetifaction@0.4.0 security:audit:production
+> node scripts/security/verify-audit.mjs production
+
+(node:124) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Next.js: 15.5.28 | PostCSS: 8.5.31 | Next PostCSS: 8.5.31 | Selector: 7.1.6 | Tailwind: 3.4.19
+PASS: package tree is installed and vulnerable PostCSS/selector versions are absent from the lockfile.
+Audit scope: production | Total: 5 (critical=0, high=1, moderate=0, low=4)
+  @react-email/render: low; fix available: {"name":"resend","version":"6.35.0","isSemVerMajor":true}
+  deepmerge: low; fix available: {"name":"resend","version":"6.35.0","isSemVerMajor":true}
+  html-to-text: low; fix available: {"name":"resend","version":"6.35.0","isSemVerMajor":true}
+  resend: low; fix available: {"name":"resend","version":"6.35.0","isSemVerMajor":true}
+  zod: high; fix available: {"name":"zod","version":"4.6.7","isSemVerMajor":true}
+FAIL: Security audit still reports vulnerabilities; DO NOT declare full resolution.

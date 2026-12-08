@@ -1,0 +1,9 @@
+(node:61) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+> vetifaction@0.4.0 check:footer-lock
+> node scripts/validate-global-footer.mjs
+
+(node:74) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Footer lock validation passed: every route uses the exact shared home-page footer.

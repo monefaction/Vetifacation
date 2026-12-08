@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Vetifaction category icon">
+<circle cx="64" cy="64" r="52" fill="#FFF1E5"/>
+<g transform="translate(28 28) scale(3)"><g fill="none" stroke="#16788A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M6 3.5v6.4a6 6 0 0 0 12 0V3.5"/><path d="M4 3.5h4M16 3.5h4"/>
+ <path d="M12 15.9v1.1a4.15 4.15 0 0 0 8.3 0v-2.2"/>
+ <circle cx="20.3" cy="12.7" r="2.2" fill="#FFF1E5"/>
+ </g></g>
+</svg>

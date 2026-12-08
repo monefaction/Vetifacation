@@ -1,0 +1,61 @@
+/* Focused source/integration checks for /blog editorial section. This is NOT browser QA. */
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const ts = require('typescript');
+let total = 0;
+const root = path.resolve(__dirname,'../..');
+const read = (rel) => fs.readFileSync(path.join(root,rel),'utf8');
+function check(name,fn){fn(); console.log(`PASS ${String(++total).padStart(2,'0')} ${name}`);}
+const page=read('app/blog/page.tsx');
+const featured=read('app/blog/_components/FeaturedArticle.tsx');
+const sidebar=read('app/blog/_components/BlogSidebar.tsx');
+const grid=read('app/blog/_components/BlogGrid.tsx');
+const style=read('app/blog/_components/BlogEditorial.module.css');
+const data=read('app/blog/[slug]/article-data.ts');
+check('blog homepage hero still first',()=>assert(page.indexOf('<BlogHero')<page.indexOf('<BlogCategoryFilter')));
+check('category section immediately precedes editorial section',()=>assert(page.indexOf('<BlogCategoryFilter')<page.indexOf('editorialStyles.section')));
+check('featured rendered in editorial main column',()=>assert(page.indexOf('<FeaturedArticle')>page.indexOf('editorialStyles.main')));
+check('sidebar included in same layout',()=>assert(page.indexOf('<BlogSidebar')>page.indexOf('<FeaturedArticle')));
+check('featured story only shown unfiltered first page',()=>assert.match(page,/isBrowse && page === 1/));
+check('published-only data from existing adapter',()=>assert.match(page,/const published = getPublishedPosts\(\)/));
+check('featured article uses existing filtered listing',()=>assert.match(page,/article=\{listing.featured\}/));
+check('only approved pricing article added to inventory',()=>assert.match(data,/publishedArticles:\s*VeterinaryArticle\[\]\s*=\s*\[houstonCostArticle\]/));
+check('featured fallback link points to real service',()=>assert.match(featured,/"\/hospice-palliative-care"/));
+check('featured CTA never advertises fake article',()=>assert.match(featured,/article \? "Read Full Article" : "Explore Our Care Services"/));
+check('featured article dates conditional',()=>assert.match(featured,/article\?\.publishedAt/));
+check('featured reading time derives from article sections',()=>assert.match(featured,/article\?\.sections\.reduce/));
+check('Great Dane image from uploaded assets',()=>assert(featured.includes('/images/blog/featured/great_dane_cutout.webp')));
+check('meadow asset referenced',()=>assert(featured.includes('/images/blog/featured/meadow_background.webp')));
+check('dog artwork is available',()=>assert(fs.statSync(path.join(root,'public/images/blog/featured/great_dane_cutout.webp')).size>100000));
+check('meadow artwork is available',()=>assert(fs.statSync(path.join(root,'public/images/blog/featured/meadow_background.webp')).size>10000));
+check('sidebar search GET /blog',()=>assert.match(sidebar,/form action="\/blog" method="get"/));
+check('sidebar search keeps q',()=>assert.match(sidebar,/name="q"/));
+check('sidebar search keeps selected category',()=>assert.match(sidebar,/name="category" value=\{category\}/));
+check('sidebar search keeps sort',()=>assert.match(sidebar,/name="sort" value="oldest"/));
+check('sidebar search id does not collide with hero search',()=>assert(sidebar.includes('blog-sidebar-search')&&!sidebar.includes('id="journal-search"')));
+check('sidebar article records are props not mock array',()=>assert.match(sidebar,/const newest = articles.slice\(0, 5\)/));
+check('sidebar article links point to real slug',()=>assert.match(sidebar,/href=\{`\/blog\/\$\{article.slug\}`\}/));
+check('sidebar uses real publication date',()=>assert.match(sidebar,/article.publishedAt/));
+check('sidebar empty state when there are no published articles',()=>assert.match(sidebar,/newest.length > 0/));
+check('newsletter does not save email or advertise live signup',()=>assert.match(sidebar,/Subscription service is not active yet/));
+check('newsletter has genuine contact route',()=>assert.match(sidebar,/href="\/contact"/));
+check('popular categories from existing six taxonomy',()=>assert.match(sidebar,/blogCategories.map\(/));
+check('popular category count derived from published data',()=>assert.match(sidebar,/filterPublishedPosts\(articles, "", item.slug\)\.length/));
+check('popular categories link to approved category routes',()=>assert.match(sidebar,/href=\{`\/blog\/category\/\$\{item.slug\}`\}/));
+check('editorial grid only on homepage, standard variant remains',()=>assert.match(grid,/variant = "standard"/));
+check('editorial article cards use actual image and title',()=>assert(grid.includes('article.image.src')&&grid.includes('article.title')));
+check('editorial cards link to existing articles',()=>assert.match(grid,/href=\{`\/blog\/\$\{article.slug\}`\}/));
+check('desktop listing uses batches of six with expandable take',()=>{assert.match(page,/pageSize: take/);assert.match(page,/BLOG_LATEST_BATCH/);});
+check('latest listing still preserves pagination',()=>assert.match(page,/<BlogPagination page=\{page\}/));
+check('latest listing still uses BlogToolbar',()=>assert.match(page,/<BlogToolbar query=\{query\}/));
+check('sidebar collapses from desktop to tablet and mobile',()=>assert(style.includes('@media (max-width: 980px)')&&style.includes('@media (max-width: 640px)')));
+check('mobile feature text has narrow-screen rule',()=>assert.match(style,/\.featureCopy \{ max-width: 100%;/));
+check('CSS no global h1 or header overrides',()=>assert(!/(?:^|\n)(?:h1|header|body|footer)\s*\{/g.test(style)));
+for (const file of ['app/blog/page.tsx','app/blog/_components/FeaturedArticle.tsx','app/blog/_components/BlogSidebar.tsx','app/blog/_components/BlogGrid.tsx']) {
+ check(`TSX parses: ${file}`,()=>{
+  const source=ts.createSourceFile(file,read(file),ts.ScriptTarget.Latest,true,ts.ScriptKind.TSX);
+  assert.equal(source.parseDiagnostics.length,0,source.parseDiagnostics.map(x=>x.messageText).join('; '));
+ });
+}
+console.log(`\n${total}/${total} focused checks passed (source checks, not live browser).`);

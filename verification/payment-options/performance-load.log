@@ -1,0 +1,4 @@
+(node:5) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+mobile {"performance":0.76,"LCP":"4.6 s","CLS":"0","warnings":[]}
+desktop {"performance":0.99,"LCP":"1.0 s","CLS":"0","warnings":[]}

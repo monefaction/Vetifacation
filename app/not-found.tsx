@@ -1,0 +1,2 @@
+import PrimaryButton from "@/components/buttons/PrimaryButton";
+export default function NotFound(){return <div className="mx-auto flex min-h-[50vh] max-w-2xl flex-col items-start justify-center px-4 py-16"><span className="eyebrow">404</span><h1 className="mt-4 text-4xl text-vet-deepTeal">Page not found</h1><p className="mt-4 text-vet-muted">The page you requested could not be found.</p><div className="mt-6"><PrimaryButton href="/">Return home</PrimaryButton></div></div>}

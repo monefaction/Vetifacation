@@ -1,0 +1,15 @@
+/* Mobile profile hero and role chip for Sam; reuse approved Laura/Victoria cards and typography. */
+.hero.hero { height: clamp(285px, 79vw, 366px); background: #e4f0ea; }
+.hero .heroBackground {
+  background: url('/technicians/sam/04_sam_mobile_background_approved.webp') center 37% / cover no-repeat;
+}
+.hero .heroPhoto {
+  object-fit: cover;
+  object-position: center 18%;
+  filter: drop-shadow(0 9px 12px rgba(7,62,65,.12));
+}
+.role.role { font-size: .77rem; }
+@media (max-width: 355px) {
+  .hero.hero { height: 280px; }
+  .role.role { font-size: .71rem; }
+}

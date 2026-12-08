@@ -1,0 +1,73 @@
+PASS 01 actual publication guard accepts complete reviewed record
+PASS 02 actual publication guard blocks drafts
+PASS 03 actual publication guard rejects missing reviewer
+PASS 04 actual publication guard rejects missing references
+PASS 05 actual publication guard rejects missing review date
+PASS 06 six real approved category slugs retained
+PASS 07 draft never included
+PASS 08 undated published entry excluded
+PASS 09 published entries newest first
+PASS 10 published count correct
+PASS 11 homepage featured reserved
+PASS 12 homepage featured excluded from listing
+PASS 13 homepage page one correct size
+PASS 14 homepage pages computed without featured
+PASS 15 homepage final page correct
+PASS 16 pagination pages contain unique entries
+PASS 17 homepage page 5 invalid
+PASS 18 query matches title insensitive
+PASS 19 query matches summary insensitive
+PASS 20 query matches category label
+PASS 21 category filtering accurate
+PASS 22 category + query intersection
+PASS 23 category + unrelated query produces zero
+PASS 24 invalid category does not fall back to all
+PASS 25 search includes featured post
+PASS 26 searched featured article can appear in result grid
+PASS 27 category featured omitted from list
+PASS 28 category page 2 receives correct count
+PASS 29 category search has no excluded feature
+PASS 30 oldest sort reverses list
+PASS 31 oldest sort across pages stays stable
+PASS 32 empty collection supports page 1
+PASS 33 empty collection page 2 invalid
+PASS 34 invalid page number 0
+PASS 35 invalid page number negative
+PASS 36 invalid page number decimal
+PASS 37 invalid page number alpha
+PASS 38 unsafe integer rejected
+PASS 39 empty page defaults 1
+PASS 40 valid page 2
+PASS 41 sort whitelist oldest
+PASS 42 unknown sort defaults latest
+PASS 43 query trims whitespace
+PASS 44 query length limited 120
+PASS 45 default homepage URL
+PASS 46 filters and sort retained on next page
+PASS 47 page 1 omits redundant page parameter
+PASS 48 home category & sort form uses GET
+PASS 49 home category form has all six options via map
+PASS 50 home sort control exists
+PASS 51 home search preserves category
+PASS 52 home search preserves oldest sort
+PASS 53 home numbered links have aria-current
+PASS 54 home rejects invalid page
+PASS 55 category search uses published-only filter
+PASS 56 category search form remains accessible with no posts
+PASS 57 category search preserves sort
+PASS 58 category numbered links have aria-current
+PASS 59 category page rejects invalid page
+PASS 60 public article inventory still empty
+PASS 61 booking config untouched by blog code
+PASS 62 TS/TSX parses: lib/blog/listing.ts
+PASS 63 TS/TSX parses: app/blog/page.tsx
+PASS 64 TS/TSX parses: app/blog/_components/BlogHero.tsx
+PASS 65 TS/TSX parses: app/blog/_components/BlogSearch.tsx
+PASS 66 TS/TSX parses: app/blog/_components/BlogToolbar.tsx
+PASS 67 TS/TSX parses: app/blog/_components/BlogPagination.tsx
+PASS 68 TS/TSX parses: app/blog/category/[slug]/page.tsx
+PASS 69 TS/TSX parses: app/blog/category/[slug]/_components/CategoryPagination.tsx
+
+69/69 focused tests passed. These are synthetic in-memory tests; they are NOT browser/production build QA.
+(node:29) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

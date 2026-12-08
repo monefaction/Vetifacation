@@ -1,0 +1,337 @@
+.slide {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 52%) minmax(0, 48%);
+  width: 100%;
+  min-height: 740px;
+  overflow: hidden;
+  color: #003f43;
+  background: #fff9f1 url('/technicians/sam/04_sam_background_desktop.webp') center / 100% 100% no-repeat;
+}
+
+.left { position: relative; min-width: 0; min-height: 740px; }
+.heading {
+  position: absolute;
+  z-index: 3;
+  top: 19%;
+  left: clamp(22px, 3.3vw, 58px);
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  font: 700 clamp(2.85rem, 4.2vw, 5rem)/0.96 Georgia, 'Times New Roman', serif;
+  letter-spacing: -0.055em;
+  text-shadow: 0 2px 9px rgba(255, 252, 248, 0.72);
+}
+.heading em { font-weight: 700; color: #e65e20; }
+
+.portrait {
+  position: absolute;
+  z-index: 2;
+  left: 37%;
+  bottom: -1.5%;
+  width: 82%;
+  height: 101%;
+  pointer-events: none;
+}
+.portraitImage {
+  object-fit: contain;
+  object-position: center bottom;
+  filter: drop-shadow(0 12px 17px rgba(9, 62, 59, .12));
+}
+.nameplate {
+  position: absolute;
+  z-index: 5;
+  bottom: 17.5%;
+  left: clamp(17px, 3.1vw, 54px);
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 81px;
+  width: min(410px, 64%);
+  padding: 11px 17px;
+  border: 1px solid white;
+  border-radius: 999px;
+  background: rgba(255, 253, 249, .97);
+  box-shadow: 0 10px 26px rgba(16, 61, 64, .16);
+  text-align: left;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.nameplate:hover { transform: translateY(-2px); box-shadow: 0 15px 32px rgba(16, 61, 64, .2); }
+.nameplate:focus-visible, .arrow:focus-visible, .dot:focus-visible { outline: 3px solid #e65e20; outline-offset: 3px; }
+.nameIcon { flex: 0 0 auto; width: 58px; height: 58px; }
+.nameText { display: flex; min-width: 0; flex-direction: column; }
+.nameText strong { font: 700 clamp(1.9rem, 2.8vw, 2.9rem)/1.05 Georgia, 'Times New Roman', serif; }
+.nameText span { margin-top: 3px; font: italic 500 clamp(.85rem, 1.1vw, 1rem)/1.25 Arial, Helvetica, sans-serif; }
+.decor { position: absolute; z-index: 4; bottom: 2%; left: 3%; width: min(40%, 285px); height: auto; pointer-events: none; }
+
+.right {
+  position: relative;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  min-width: 0;
+  padding: 19px clamp(15px, 2vw, 34px) 20px clamp(8px, 1.4vw, 24px);
+}
+.mobileNav { display: none; }
+.desktopNav { display: block; }
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 88px;
+  padding: 8px 14px;
+  border: 1px solid #e9efea;
+  border-radius: 999px;
+  background: rgba(255,255,255,.96);
+  box-shadow: 0 6px 20px rgba(11, 65, 67, .15);
+}
+.arrow { flex: 0 0 50px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: none; cursor: pointer; }
+.arrow img { width: 50px; height: 50px; }
+.arrow:hover { transform: translateY(-2px); }
+.navigationCenter { display: flex; flex-direction: column; align-items: center; gap: 4px; min-width: 0; text-align: center; }
+.navigationTitle { margin: 0; font: 800 clamp(.78rem, 1.18vw, 1.15rem)/1.2 Arial, Helvetica, sans-serif; letter-spacing: .13em; text-transform: uppercase; }
+.dots { display: flex; align-items: center; justify-content: center; gap: 8px; }
+.dot { width: 11px; height: 11px; padding: 0; border: 0; border-radius: 50%; background: #cdd0d3; cursor: pointer; }
+.dotActive { background: #e65e20; }
+.counter { margin: 0; font: 700 clamp(.9rem, 1.26vw, 1.3rem)/1.15 Arial, Helvetica, sans-serif; letter-spacing: .045em; font-variant-numeric: tabular-nums; }
+
+.cards { display: flex; flex: 1; flex-direction: column; justify-content: space-between; gap: 9px; min-width: 0; }
+.card {
+  display: grid;
+  grid-template-columns: 70px minmax(0, 1fr);
+  align-items: center;
+  gap: 14px;
+  min-height: 94px;
+  padding: 10px 14px;
+  border: 1px solid rgba(255,255,255,.91);
+  border-radius: 24px;
+  background: rgba(255,255,255,.95);
+  box-shadow: 0 6px 18px rgba(16, 60, 64, .12);
+}
+.cardIcon { width: 68px; height: 68px; object-fit: contain; }
+.card p, .card blockquote {
+  margin: 0;
+  padding-left: 13px;
+  border-left: 2px solid #0e6b69;
+  color: #192e32;
+  font: 400 clamp(.87rem, 1.02vw, 1.04rem)/1.38 Arial, Helvetica, sans-serif;
+  overflow-wrap: break-word;
+}
+.card strong { font-weight: 800; color: #003f43; }
+.quote { background: rgba(255,239,226,.97); }
+.quote blockquote { border-color: #e65e20; color: #003f43; font-size: clamp(1rem, 1.32vw, 1.3rem); font-weight: 750; font-style: italic; }
+
+@media (min-width: 1024px) and (max-width: 1280px) {
+  .slide, .left { min-height: 790px; }
+  .heading { font-size: clamp(2.7rem, 3.7vw, 4rem); }
+  .portrait { left: 34%; height: 94%; }
+  .nameplate { width: min(340px, 75%); }
+  .right { padding: 17px 13px 18px 8px; }
+  .navigation { min-height: 76px; }
+  .arrow { flex-basis: 45px; }
+  .arrow img { width: 45px; height: 45px; }
+  .card { grid-template-columns: 58px minmax(0,1fr); gap: 8px; padding: 10px 11px; }
+  .cardIcon { width: 55px; height: 55px; }
+  .card p, .card blockquote { padding-left: 8px; font-size: .86rem; }
+}
+
+@media (max-width: 1023px) {
+  .slide {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    background: #fff9f1 url('/technicians/sam/04_sam_background_mobile.webp') center top / cover no-repeat;
+  }
+  .mobileNav { position: relative; z-index: 8; display: block; width: min(610px, calc(100% - 36px)); margin: 16px auto 0; }
+  .desktopNav { display: none; }
+  .left { min-height: clamp(525px, 74vw, 680px); }
+  .heading { top: 6%; left: 5%; font-size: clamp(2.25rem, 5.5vw, 3rem); }
+  .portrait { left: 24%; width: 70%; height: 67%; bottom: 0; }
+  .nameplate { bottom: 9%; left: 5%; width: min(330px, 53%); }
+  .decor { width: min(36%, 250px); bottom: 1%; }
+  .right { padding: 12px clamp(14px, 5vw, 50px) 28px; background: rgba(255,249,241,.91); }
+  .cards { max-width: 730px; width: 100%; margin: 0 auto; gap: 12px; }
+  .card { grid-template-columns: 65px minmax(0, 1fr); gap: 11px; padding: 14px; }
+  .card p, .card blockquote { font-size: clamp(.92rem, 1.85vw, 1.1rem); }
+  .quote blockquote { font-size: clamp(1rem, 2vw, 1.25rem); }
+}
+
+@media (max-width: 639px) {
+  .mobileNav { width: calc(100% - 22px); margin-top: 11px; }
+  .navigation { min-height: 68px; padding: 7px 8px; gap: 5px; }
+  .arrow { flex-basis: 42px; }
+  .arrow img { width: 42px; height: 42px; }
+  .navigationTitle { font-size: clamp(.55rem, 2.65vw, .78rem); letter-spacing: .07em; }
+  .dots { gap: 6px; }
+  .dot { width: 8px; height: 8px; }
+  .counter { font-size: .85rem; }
+  .left { min-height: clamp(515px, 136vw, 600px); }
+  .heading { top: 5.5%; left: 5%; max-width: 80%; font-size: clamp(2.05rem, 8.1vw, 2.7rem); }
+  .portrait { left: 11%; width: 92%; height: 68%; bottom: 0; }
+  .nameplate { bottom: 8%; left: 4%; gap: 8px; width: min(270px, 77%); min-height: 66px; padding: 8px 10px; }
+  .nameIcon { width: 43px; height: 43px; }
+  .nameText strong { font-size: 1.55rem; }
+  .nameText span { font-size: .7rem; }
+  .decor { width: 39%; left: 2%; bottom: 1%; }
+  .right { padding: 12px 11px 24px; }
+  .cards { gap: 10px; }
+  .card { grid-template-columns: 52px minmax(0, 1fr); gap: 9px; min-height: 0; padding: 11px 9px; border-radius: 20px; }
+  .cardIcon { width: 50px; height: 50px; }
+  .card p, .card blockquote { padding-left: 9px; font-size: .875rem; line-height: 1.45; }
+  .quote blockquote { font-size: .94rem; }
+}
+@media (max-width: 360px) {
+  .heading { font-size: 1.91rem; }
+  .nameplate { width: 80%; }
+  .card p, .card blockquote { font-size: .835rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nameplate, .arrow { transition: none; }
+}
+
+
+/* Sam mobile-only profile: approved three-screen cover layout. Desktop/tablet stays intact. */
+.phoneCover { display: none; }
+
+@media (max-width: 639px) {
+  .slide { display: block; min-height: 0; background: #fffaf4; }
+  .slide > .mobileNav,
+  .slide > .left,
+  .slide > .right { display: none; }
+
+  .phoneCover {
+    position: relative;
+    isolation: isolate;
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: clamp(670px, 190vw, 790px);
+    overflow: hidden;
+    background: #fff9f1 url('/technicians/sam/04_sam_mobile_background_approved.webp') center top / 100% 100% no-repeat;
+  }
+  .phoneCoverNavigation {
+    position: absolute;
+    z-index: 10;
+    top: 11px;
+    right: 11px;
+    left: 11px;
+  }
+  .phoneCoverNavigation .navigation { min-height: 69px; padding: 7px 9px; gap: 6px; }
+  .phoneCoverNavigation .navigationTitle { font-size: clamp(.62rem, 2.8vw, .85rem); letter-spacing: .085em; }
+  .phoneCoverNavigation .counter { font-size: .87rem; }
+  .phoneCoverNavigation .arrow { flex-basis: 43px; }
+  .phoneCoverNavigation .arrow img { width: 43px; height: 43px; }
+
+  .phoneCoverIntroduction {
+    position: absolute;
+    z-index: 6;
+    top: 126px;
+    right: 10px;
+    left: 10px;
+    text-align: center;
+    pointer-events: none;
+  }
+  .phoneCoverHeading {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin: 0;
+    color: #063f43;
+    font: italic 700 clamp(1.9rem, 8.15vw, 2.53rem)/1.03 var(--vet-font-editorial), Georgia, 'Times New Roman', serif;
+    letter-spacing: -.055em;
+  }
+  .phoneCoverHeading em { color: #e65e20; font-weight: inherit; }
+  .phoneHeadingSwoosh {
+    display: block;
+    width: min(48%, 180px);
+    height: 8px;
+    margin: 8px 7% 0 auto;
+    border-top: 4px solid #e65e20;
+    border-radius: 95% 50% 0 0;
+    transform: rotate(-4deg);
+  }
+  .phoneCoverSupport {
+    max-width: 330px;
+    margin: 12px auto 0;
+    color: #152f36;
+    font: 500 clamp(.87rem, 3.75vw, 1.04rem)/1.42 Arial, Helvetica, sans-serif;
+    text-shadow: 0 1px 6px rgba(255,255,255,.8);
+  }
+
+  .phonePortraitWindow {
+    position: absolute;
+    z-index: 4;
+    top: 45%;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    overflow: hidden;
+    pointer-events: none;
+  }
+  .phoneCoverPortrait {
+    position: absolute;
+    top: 0;
+    left: -2%;
+    width: 104%;
+    height: auto;
+    max-width: none;
+    filter: drop-shadow(0 12px 13px rgba(12,47,50,.09));
+  }
+
+  .phoneCoverCard {
+    position: absolute;
+    z-index: 9;
+    right: 12px;
+    bottom: 45px;
+    left: 12px;
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr) 43px;
+    align-items: center;
+    gap: 10px;
+    min-height: 98px;
+    padding: 11px 12px;
+    border: 1px solid rgba(255,255,255,.98);
+    border-radius: 26px;
+    background: rgba(255,253,249,.97);
+    box-shadow: 0 12px 26px rgba(0,44,48,.2);
+    color: #073e41;
+    text-align: left;
+    cursor: pointer;
+  }
+  .phoneCoverCard:focus-visible { outline: 3px solid #e65e20; outline-offset: 3px; }
+  .phoneCoverPaw { width: 51px; height: 51px; object-fit: contain; }
+  .phoneCoverCardText { display: flex; min-width: 0; flex-direction: column; gap: 2px; }
+  .phoneCoverCardText > strong {
+    font: 700 clamp(1.65rem, 7vw, 2.05rem)/1.05 var(--vet-font-editorial), Georgia, 'Times New Roman', serif;
+  }
+  .phoneCoverCardText > span:nth-child(2) { font: 500 clamp(.73rem, 3vw, .93rem)/1.25 Arial, Helvetica, sans-serif; }
+  .phoneCoverLink { display: inline-flex; align-items: center; gap: 6px; margin-top: 5px; color: #0e6b69; font: 800 .78rem/1.25 Arial, Helvetica, sans-serif; }
+  .phoneCoverArrow {
+    display: grid;
+    place-items: center;
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    background: #e65e20;
+    color: #fff;
+    box-shadow: 0 5px 12px rgba(230,94,32,.2);
+  }
+}
+
+@media (max-width: 355px) {
+  .phoneCover { height: 660px; }
+  .phoneCoverNavigation { left: 8px; right: 8px; }
+  .phoneCoverIntroduction { top: 124px; }
+  .phoneCoverHeading { font-size: 1.8rem; }
+  .phoneCoverSupport { font-size: .85rem; }
+  .phonePortraitWindow { top: 44%; }
+  .phoneCoverCard { left: 9px; right: 9px; grid-template-columns: 42px minmax(0, 1fr) 40px; padding: 9px; gap: 8px; }
+  .phoneCoverPaw { width: 42px; height: 42px; }
+  .phoneCoverCardText > strong { font-size: 1.6rem; }
+  .phoneCoverCardText > span:nth-child(2) { font-size: .73rem; }
+  .phoneCoverArrow { width: 40px; height: 40px; }
+}

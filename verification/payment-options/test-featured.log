@@ -1,0 +1,47 @@
+PASS 01 blog homepage hero still first
+PASS 02 category section immediately precedes editorial section
+PASS 03 featured rendered in editorial main column
+PASS 04 sidebar included in same layout
+PASS 05 featured story only shown unfiltered first page
+PASS 06 published-only data from existing adapter
+PASS 07 featured article uses existing filtered listing
+PASS 08 no sample articles added to inventory
+PASS 09 featured fallback link points to real service
+PASS 10 featured CTA never advertises fake article
+PASS 11 featured article dates conditional
+PASS 12 featured reading time derives from article sections
+PASS 13 Great Dane image from uploaded assets
+PASS 14 meadow asset referenced
+PASS 15 dog artwork is available
+PASS 16 meadow artwork is available
+PASS 17 sidebar search GET /blog
+PASS 18 sidebar search keeps q
+PASS 19 sidebar search keeps selected category
+PASS 20 sidebar search keeps sort
+PASS 21 sidebar search id does not collide with hero search
+PASS 22 sidebar article records are props not mock array
+PASS 23 sidebar article links point to real slug
+PASS 24 sidebar uses real publication date
+PASS 25 sidebar empty state when there are no published articles
+PASS 26 newsletter does not save email or advertise live signup
+PASS 27 newsletter has genuine contact route
+PASS 28 popular categories from existing six taxonomy
+PASS 29 popular category count derived from published data
+PASS 30 popular categories link to approved category routes
+PASS 31 editorial grid only on homepage, standard variant remains
+PASS 32 editorial article cards use actual image and title
+PASS 33 editorial cards link to existing articles
+PASS 34 desktop listing uses batches of six with expandable take
+PASS 35 latest listing still preserves pagination
+PASS 36 latest listing still uses BlogToolbar
+PASS 37 sidebar collapses from desktop to tablet and mobile
+PASS 38 mobile feature text has narrow-screen rule
+PASS 39 CSS no global h1 or header overrides
+PASS 40 TSX parses: app/blog/page.tsx
+PASS 41 TSX parses: app/blog/_components/FeaturedArticle.tsx
+PASS 42 TSX parses: app/blog/_components/BlogSidebar.tsx
+PASS 43 TSX parses: app/blog/_components/BlogGrid.tsx
+
+43/43 focused checks passed (source checks, not live browser).
+(node:5) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

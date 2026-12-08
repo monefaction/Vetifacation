@@ -1,0 +1,22 @@
+[
+  {
+    "script": "lint",
+    "exitCode": 0
+  },
+  {
+    "script": "check:footer-lock",
+    "exitCode": 0
+  },
+  {
+    "script": "check:phone",
+    "exitCode": 0
+  },
+  {
+    "script": "check:concierge-spacing",
+    "exitCode": 0
+  },
+  {
+    "script": "security:audit:full",
+    "exitCode": 0
+  }
+]

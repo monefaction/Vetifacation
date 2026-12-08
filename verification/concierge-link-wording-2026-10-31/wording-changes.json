@@ -1,0 +1,17 @@
+{
+  "app/layout.tsx": 1,
+  "app/_components/HomeHero.tsx": 1,
+  "app/contact/page.tsx": 2,
+  "app/about/page.tsx": 1,
+  "app/hospice-palliative-care/_components/hospiceFaqData.ts": 2,
+  "app/contact/_components/ContactDetails.tsx": 2,
+  "app/contact/_components/EmergencyBoundaryNotice.tsx": 1,
+  "components/layout/MobileNavigation.tsx": 1,
+  "components/layout/SiteFooter.tsx": 1,
+  "components/layout/AnnouncementBar.tsx": 1,
+  "components/locations/EditorialCityPage.tsx": 1,
+  "config/site.ts": 1,
+  "config/seo.ts": 1,
+  "data/editorial-city-pages.ts": 9,
+  "data/home-faqs.ts": 3
+}

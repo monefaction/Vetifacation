@@ -1,0 +1,60 @@
+:root {
+  --vet-deep-teal: #123f43;
+  --vet-rich-teal: #087c7a;
+  --vet-aqua: #58c8c4;
+  --vet-orange: #f47a27;
+  --vet-tangerine: #ff9d45;
+  --vet-gold: #f4c85a;
+  --vet-sage: #dcebd8;
+  --vet-fresh-sage: #a8c89b;
+  --vet-sky: #ddf2f6;
+  --vet-blue: #69b9db;
+  --vet-warm-cream: #fff1dc;
+  --vet-cream: #fff9f0;
+  --vet-ivory: #f8f4ea;
+  --vet-white: #ffffff;
+  --vet-body: #21484c;
+  --vet-muted: #637c7d;
+
+  --vet-deep-teal-rgb: 18 63 67;
+  --vet-rich-teal-rgb: 8 124 122;
+  --vet-aqua-rgb: 88 200 196;
+  --vet-orange-rgb: 244 122 39;
+  --vet-tangerine-rgb: 255 157 69;
+  --vet-gold-rgb: 244 200 90;
+  --vet-sage-rgb: 220 235 216;
+  --vet-fresh-sage-rgb: 168 200 155;
+  --vet-sky-rgb: 221 242 246;
+  --vet-blue-rgb: 105 185 219;
+  --vet-warm-cream-rgb: 255 241 220;
+  --vet-cream-rgb: 255 249 240;
+  --vet-ivory-rgb: 248 244 234;
+  --vet-white-rgb: 255 255 255;
+  --vet-body-rgb: 33 72 76;
+  --vet-muted-rgb: 99 124 125;
+
+  --background: 37 100% 96%;
+  --foreground: 178 55% 16%;
+  --border: 177 20% 82%;
+  --input: 177 20% 82%;
+  --ring: 177 65% 26%;
+  --primary: 177 65% 26%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 176 52% 46%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 192 39% 91%;
+  --muted-foreground: 174 12% 43%;
+  --accent: 19 78% 53%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 9 67% 49%;
+  --destructive-foreground: 0 0% 100%;
+
+  --radius-card: 1.5rem;
+  --radius-control: 0.875rem;
+  --container-max: 90rem;
+  --shadow-card: 0 12px 36px rgba(18, 63, 61, 0.08);
+  --shadow-lift: 0 22px 54px rgba(18, 63, 61, 0.14);
+  --section-space: clamp(4rem, 6vw, 6.5rem);
+  --transition-fast: 180ms cubic-bezier(.2,.8,.2,1);
+  --transition-base: 260ms cubic-bezier(.2,.8,.2,1);
+}

@@ -1,0 +1,96 @@
+@import "../styles/fonts.css";
+@import "../styles/tokens.css";
+@import "../styles/typography.css";
+@import "../styles/utilities.css";
+@import "../styles/animations.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { border-color: hsl(var(--border)); }
+html { scroll-behavior: smooth; background: var(--vet-cream); overflow-x: clip; }
+body { min-height: 100vh; margin: 0; background: var(--vet-cream); color: var(--vet-body); overflow-x: clip; }
+::selection { background: var(--vet-gold); color: var(--vet-deep-teal); }
+a { color: inherit; }
+img, picture, video, canvas { max-width: 100%; }
+button, input, select, textarea { max-width: 100%; }
+main, section, article, aside, header, footer, nav { min-width: 0; }
+
+/* The home reveal components are static on phones. Their server-rendered
+ * motion state must also be neutralized before hydration, so content cannot
+ * briefly slide behind its clipped section as CSS/fonts/images load. This
+ * targets homepage animation wrappers, never the document or carousel viewport. */
+@media (max-width: 767px) {
+  [data-home-motion], [data-home-how-motion],
+  [data-home-how-motion] [style*="transform"] {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+}
+
+/*
+ * GLOBAL FOOTER DESIGN LOCK
+ * The root SiteFooter is intentionally identical on every route.
+ * Do not add page-specific footer background, text, button, or link overrides here.
+ * Change the shared footer only in components/layout/SiteFooter.tsx.
+ */
+
+@media (max-width: 639px) {
+  :root { --section-space: clamp(2.75rem, 10vw, 3.5rem); }
+  h1 { font-size: clamp(2.35rem, 12vw, 3.15rem); line-height: .98; }
+  h2 { font-size: clamp(2rem, 10vw, 2.65rem); line-height: 1; }
+  h3 { font-size: clamp(1.35rem, 7vw, 1.85rem); }
+  p, li, dd, dt, label, a, button { overflow-wrap: anywhere; }
+}
+
+@media (max-width: 1023px) { body { padding-bottom: calc(5.25rem + env(safe-area-inset-bottom, 0px)); } }
+
+/*
+ * Vetifaction typography consistency — website-wide.
+ * Body/card copy: Lora. Editorial headings: Cormorant Garamond.
+ * Font sizes for live copy are normalized in page components; this shared
+ * baseline ensures the same fonts on every route without resizing headings,
+ * squeezing image-overlay cards, or affecting desktop layouts arbitrarily.
+ */
+body {
+  --vet-font-copy: var(--font-lora), Georgia, serif;
+  --vet-font-editorial: var(--font-cormorant), Georgia, serif;
+  font-family: var(--vet-font-copy);
+}
+
+/* Labels, form fields, controls, and normal content share one body family. */
+:where(button, input, textarea, select, optgroup, label, summary),
+main :where(p, li, dd, dt, blockquote, figcaption) {
+  font-family: var(--vet-font-copy);
+}
+
+/* Intentional editorial type hierarchy; existing h1–h6 sizes are preserved. */
+:where(h1, h2, h3, h4, h5, h6),
+.font-display,
+.font-subheading,
+.vet-subheading {
+  font-family: var(--vet-font-editorial);
+}
+
+/* Authored body/font-face utility aliases used by isolated components. */
+.font-body,
+.font-lora {
+  font-family: var(--vet-font-copy);
+}
+.font-cormorant {
+  font-family: var(--vet-font-editorial);
+}
+
+/* Match the existing phone-sized layout, without blanket !important font
+   rules that previously overrode component sizes and caused inconsistencies. */
+@media (max-width: 639px) {
+  main { font-size: 17px; }
+}
+
+/* Hover is decorative; never hide or move server-rendered content on load. */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .home-card-hover { transition: transform 220ms ease-out; }
+  .home-card-hover:hover { transform: translateY(-4px); }
+}

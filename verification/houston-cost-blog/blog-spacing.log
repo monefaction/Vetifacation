@@ -1,0 +1,9 @@
+(node:103) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+> vetifaction@0.4.0 check:concierge-spacing
+> node scripts/verify-concierge-spacing.mjs
+
+(node:116) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Concierge responsive spacing checks passed (source-level assertions; not browser screenshot QA).

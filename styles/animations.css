@@ -1,0 +1,7 @@
+@media (prefers-reduced-motion: no-preference) {
+  .transition-premium { transition: transform var(--transition-base), box-shadow var(--transition-base), background-color var(--transition-base), color var(--transition-base); }
+  .hover-lift:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

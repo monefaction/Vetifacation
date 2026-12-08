@@ -1,0 +1,199 @@
+{
+  "scope": "Source metadata and link references; not rendered HTTP verification",
+  "titleCount": 33,
+  "indexableTitles": 25,
+  "titles": [
+    {
+      "route": "/about",
+      "title": "About Vetifaction | Mobile In-Home Veterinary Care in Greater Houston",
+      "index": true
+    },
+    {
+      "route": "/accessibility",
+      "title": "Accessibility | Vetifaction",
+      "index": false
+    },
+    {
+      "route": "/blog",
+      "title": "Pet Care Articles & Veterinary Guidance | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/concierge",
+      "title": "Concierge Services | Personalized Pet Care | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/contact",
+      "title": "Contact Vetifaction | Mobile In-Home Veterinary Care",
+      "index": true
+    },
+    {
+      "route": "/cremation-aftercare",
+      "title": "Pet Cremation & Aftercare in Greater Houston | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/hospice-palliative-care",
+      "title": "In-Home Pet Hospice & Palliative Care in Houston | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/in-home-diagnostics",
+      "title": "In-Home Pet Diagnostics in Greater Houston | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/in-home-pet-euthanasia",
+      "title": "In-Home Pet Euthanasia in Greater Houston | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/mobile-vet-cypress-tx",
+      "title": "Mobile Vet Cypress TX | In-Home Care | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/mobile-vet-fulshear-tx",
+      "title": "Mobile Vet Fulshear TX | Home Care | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/mobile-vet-houston-tx",
+      "title": "Mobile Vet Houston TX | In-Home Care | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/mobile-vet-katy-tx",
+      "title": "Mobile Vet Katy TX | In-Home Care | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/mobile-vet-missouri-city-tx",
+      "title": "Mobile Vet Missouri City TX | Home Care | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/mobile-vet-richmond-tx",
+      "title": "Mobile Vet Richmond TX | In-Home Care | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/mobile-vet-rosenberg-tx",
+      "title": "Mobile Vet Rosenberg TX | Home Care | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/mobile-vet-stafford-tx",
+      "title": "Mobile Vet Stafford TX | Home Visits | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/mobile-vet-sugar-land-tx",
+      "title": "Mobile Vet Sugar Land TX | Home Visits | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/",
+      "title": "Mobile In-Home Vet in Greater Houston | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/payment-options",
+      "title": "Payment Options & Pet Insurance | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/privacy-policy",
+      "title": "Privacy Policy | Vetifaction",
+      "index": false
+    },
+    {
+      "route": "/senior-geriatric-care",
+      "title": "In-Home Senior Pet Care in Greater Houston | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/service-areas",
+      "title": "Mobile Veterinary Service Areas in Greater Houston, TX | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/sick-pet-medical-care",
+      "title": "In-Home Sick Pet Veterinary Care in Greater Houston | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/terms",
+      "title": "Terms of Service | Vetifaction",
+      "index": false
+    },
+    {
+      "route": "/wellness-preventive-care",
+      "title": "In-Home Wellness & Preventive Vet Care in Houston | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/blog/category/pet-health-wellness",
+      "title": "Pet Health & Wellness Articles and Guides | Vetifaction",
+      "index": false
+    },
+    {
+      "route": "/blog/category/mobile-veterinary-care",
+      "title": "Mobile Veterinary Care and Home Visit Guides | Vetifaction",
+      "index": false
+    },
+    {
+      "route": "/blog/category/senior-pet-care",
+      "title": "Senior Pet Care, Comfort and Quality-of-Life Guides | Vetifaction",
+      "index": false
+    },
+    {
+      "route": "/blog/category/hospice-palliative-care",
+      "title": "Pet Hospice & Palliative Care Articles | Vetifaction",
+      "index": false
+    },
+    {
+      "route": "/blog/category/in-home-pet-euthanasia",
+      "title": "In-Home Pet Euthanasia Guides and Resources | Vetifaction",
+      "index": true
+    },
+    {
+      "route": "/blog/category/pet-aftercare-grief",
+      "title": "Pet Aftercare, Remembrance and Grief Guides | Vetifaction",
+      "index": false
+    },
+    {
+      "route": "/blog/in-home-pet-euthanasia-cost-houston",
+      "title": "In-Home Pet Euthanasia Cost in Houston | Vetifaction",
+      "index": true
+    }
+  ],
+  "internalLinkReferences": 288,
+  "uniqueInternalDestinations": 65,
+  "externalLiteralUrls": 20,
+  "externalUrls": [
+    "https://bluepearlvet.com/hospital/spring-tx/pet-hospice/",
+    "https://heartstringspethospice.com/houston-in-home-euthanasia-veterinarians/",
+    "https://monefaction.com/",
+    "https://vet.digitail.io/clinics/vetifaction",
+    "https://vetifaction.ourvet.com/pet/",
+    "https://vetmed.illinois.edu/pet-health-columns/euthanasia-saying-goodbye-to-pet/",
+    "https://view.publitas.com/96048/3055022/pdfs/e51cfda4-ff9a-4653-a1f8-80d2a52f1727.pdf?response-content-disposition=attachment%3B+filename%2A%3DUTF-8%27%27Gateway%2520Services%2520-%2520Place%2520holder%2520for%2520unpriced%2520round%2520white%2520paw%2520print%2520catalog.pdf",
+    "https://withcherry.com/consumers",
+    "https://withcherry.com/veterinary",
+    "https://www.aaha.org/resources/2016-aaha-iaahpc-end-of-life-care-guidelines/",
+    "https://www.aaha.org/resources/2016-aaha-iaahpc-end-of-life-care-guidelines/end-of-life-event/",
+    "https://www.aaha.org/resources/end-of-life-care-for-pets/",
+    "https://www.carecredit.com/apply/",
+    "https://www.carecredit.com/vetmed/",
+    "https://www.codapet.com/cities/houston-tx",
+    "https://www.facebook.com/profile.php?id=61595603895562",
+    "https://www.instagram.com/vetifaction/",
+    "https://www.lapoflove.com/find-a-vet/Texas/Houston/services",
+    "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/euthanasia-what-expect-and-what-questions-ask-first",
+    "https://www.vet.cornell.edu/facts-about-euthanasia-small-animals"
+  ],
+  "dynamicExpressions": 125,
+  "issues": []
+}

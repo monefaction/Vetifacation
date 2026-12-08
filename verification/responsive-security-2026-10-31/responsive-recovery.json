@@ -1,0 +1,12 @@
+{
+  "verifiedEntries": 989,
+  "changed": [
+    "Vetifaction_Updated/app/payment-options/page.tsx",
+    "Vetifaction_Updated/components/layout/DesktopNavigation.tsx",
+    "Vetifaction_Updated/components/layout/FooterNavigation.tsx",
+    "Vetifaction_Updated/components/layout/MobileNavigation.tsx",
+    "Vetifaction_Updated/components/layout/SiteFooter.tsx",
+    "Vetifaction_Updated/components/layout/SiteHeader.tsx",
+    "Vetifaction_Updated/components/layout/TabletNavigation.tsx"
+  ]
+}

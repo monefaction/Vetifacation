@@ -1,0 +1,10 @@
+{
+  "name": "@vetifaction/minimatch-compat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Legacy CommonJS call signature backed entirely by patched upstream minimatch",
+  "main": "index.cjs",
+  "dependencies": {
+    "minimatch-patched": "npm:minimatch@11.0.1"
+  }
+}

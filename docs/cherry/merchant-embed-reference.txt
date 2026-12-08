@@ -1,0 +1,95 @@
+CHERRY WIDGET — FULL PAGE / INLINE CALCULATOR
+Original merchant-provided configuration (no changes).
+
+<!-- CHERRY WIDGET BEGIN -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400..900&family=Slabo+27px&family=Lato:wght@100;300;400;700;900&family=Raleway:wght@100..900&family=Montserrat:wght@100..900&family=Oswald:wght@200..700&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Roboto:wght@100..900&family=Source+Sans+3:wght@200..900&family=PT+Sans:wght@400;700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet" />
+<script>
+    (function (w, d, s, o, f, js, fjs) {
+        w[o] = w[o] || function () {
+            (w[o].q = w[o].q || []).push(arguments);
+        };
+        (js = d.createElement(s)), (fjs = d.getElementsByTagName(s)[0]);
+        js.id = o;
+        js.src = f;
+        js.async = 1;
+        fjs.parentNode.insertBefore(js, fjs);
+    })(window, document, "script", "_hw", "https://files.withcherry.com/widgets/widget.js");
+    _hw("init", {
+        debug: false,
+        variables: {
+            slug: "vetifaction-pllc",
+            name: "Vetifaction PLLC",
+            images: [36],
+            customLogo: "",
+            defaultPurchaseAmount: 750,
+            customImage: "",
+            imageCategory: "veterinary",
+            language: "en",
+        },
+        styles: {
+            primaryColor: "#d4a259",
+            secondaryColor: "#d4a25910",
+            fontFamily: "Montserrat",
+            headerFontFamily: "Montserrat",
+        }
+    }, ["hero","calculator","howitworks","faq"]);
+</script>
+<div id="all"></div>
+<div id="hero"></div>
+<div id="calculator"></div>
+<div id="howitworks"></div>
+<div id="testimony"></div>
+<div id="faq"></div>
+<!-- CHERRY WIDGET END -->
+
+
+CHERRY WIDGET — FLOATING ESTIMATOR BUTTON
+Original merchant-provided configuration (no changes).
+
+<!-- CHERRY WIDGET BEGIN -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400..900&family=Slabo+27px&family=Lato:wght@100;300;400;700;900&family=Raleway:wght@100..900&family=Montserrat:wght@100..900&family=Oswald:wght@200..700&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Roboto:wght@100..900&family=Source+Sans+3:wght@200..900&family=PT+Sans:wght@400;700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet" />
+<script>
+    (function (w, d, s, o, f, js, fjs) {
+        w[o] = w[o] || function () {
+            (w[o].q = w[o].q || []).push(arguments);
+        };
+        (js = d.createElement(s)), (fjs = d.getElementsByTagName(s)[0]);
+        js.id = o;
+        js.src = f;
+        js.async = 1;
+        fjs.parentNode.insertBefore(js, fjs);
+    })(window, document, "script", "_hw", "https://files.withcherry.com/widgets/widget.js");
+    _hw("init", {
+        debug: false,
+        variables: {
+            slug: "vetifaction-pllc",
+            name: "Vetifaction PLLC",
+            images: [36],
+            customLogo: "",
+            defaultPurchaseAmount: 750,
+            customImage: "",
+            imageCategory: "veterinary",
+            language: "en",
+        },
+        styles: {
+            primaryColor: "#d4a259",
+            secondaryColor: "#d4a25910",
+            fontFamily: "Montserrat",
+            headerFontFamily: "Montserrat",
+            floatingEstimator: {
+                position: "bottom-right",
+                offset: {
+                    x: "0px",
+                    y: "0px"
+                },
+                zIndex: 9999,
+                ctaFontFamily: "Montserrat",
+                bodyFontFamily: "Montserrat",
+                ctaColor: "#d4a259",
+                ctaTextColor: "#FFFFFF"
+            }
+        }
+    }, ["floatingEstimator"]);
+</script>
+<div id="floatingEstimator"></div>
+<!-- CHERRY WIDGET END -->

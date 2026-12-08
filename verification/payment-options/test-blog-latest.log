@@ -1,0 +1,52 @@
+PASS 01 initial batch six
+PASS 02 default batch six
+PASS 03 valid 6
+PASS 04 valid 12
+PASS 05 valid 18
+PASS 06 valid 60
+PASS 07 invalid 0
+PASS 08 invalid -1
+PASS 09 invalid 5
+PASS 10 invalid 7
+PASS 11 invalid 0x24
+PASS 12 invalid 6.1
+PASS 13 invalid 61
+PASS 14 invalid 66
+PASS 15 invalid Infinity
+PASS 16 invalid a
+PASS 17 invalid 999999999999999999999999
+PASS 18 first visible six after reserved featured
+PASS 19 expanded twelve append six without duplication
+PASS 20 filtered result does not exclude first search match
+PASS 21 expand preserves search category sort
+PASS 22 default take omits redundant parameter
+PASS 23 regular numbered page still preserves filters
+PASS 24 latest section placed after feature
+PASS 25 no duplicate sidebar rendering
+PASS 26 compact screenshot-inspired filter pills
+PASS 27 full filtering still accessible
+PASS 28 real expanding load more link
+PASS 29 limit 60 prevents endless same-link loop
+PASS 30 numbered pages retained
+PASS 31 untrusted invalid take rejected
+PASS 32 expanded query flagged noindex
+PASS 33 six-card actual data rendering not screenshots
+PASS 34 full image/title/link accessible
+PASS 35 reading time derives from actual article content
+PASS 36 date conditional, no hardcoded samples
+PASS 37 right sidebar search recent newsletter categories retained
+PASS 38 newsletter does not fake a signup
+PASS 39 responsive layout 3 to 2 to 1-column sidebar
+PASS 40 published-only source
+PASS 41 source has no sample published articles
+PASS 42 empty article has no fake duration
+PASS 43 article text calculates minute estimate
+PASS 44 reading time grows with actual content
+PASS 45 valid TypeScript syntax app/blog/page.tsx
+PASS 46 valid TypeScript syntax app/blog/_components/BlogGrid.tsx
+PASS 47 valid TypeScript syntax lib/blog/listing.ts
+PASS 48 valid TypeScript syntax lib/blog/reading-minutes.ts
+
+48/48 focused checks passed (not a live Next.js production build).
+(node:21) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

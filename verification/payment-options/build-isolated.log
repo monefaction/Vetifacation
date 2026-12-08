@@ -1,0 +1,124 @@
+(node:7) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+> vetifaction@0.4.0 build
+> node scripts/prepare-production-build.mjs && next build
+
+(node:20) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Removed previous .next build output to prevent stale-manifest/module errors.
+Node.js 22 verified; clean Next.js production build may begin.
+(node:28) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+   ▲ Next.js 15.5.28
+
+   Creating an optimized production build ...
+(node:51) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:72) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:93) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ Compiled successfully in 40s
+   Linting and checking validity of types ...
+(node:114) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:115) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+   Collecting page data ...
+(node:145) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:138) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:144) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:164) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:146) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:170) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:172) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:157) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+   Generating static pages (0/51) ...
+(node:202) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:222) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:209) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:228) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:221) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:240) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:203) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:215) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+   Generating static pages (12/51) 
+   Generating static pages (25/51) 
+   Generating static pages (38/51) 
+ ✓ Generating static pages (51/51)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                     Size  First Load JS
+┌ ○ /                                        13.3 kB         170 kB
+├ ○ /_not-found                                161 B         103 kB
+├ ○ /about                                   6.55 kB         157 kB
+├ ○ /accessibility                             161 B         103 kB
+├ ƒ /api/contact                               161 B         103 kB
+├ ƒ /api/visit-request                         161 B         103 kB
+├ ○ /apple-icon.png                              0 B            0 B
+├ ƒ /blog                                    1.97 kB         113 kB
+├ ● /blog/[slug]                             3.36 kB         121 kB
+├ ● /blog/category/[slug]                      179 B         111 kB
+├   ├ /blog/category/pet-health-wellness
+├   ├ /blog/category/mobile-veterinary-care
+├   ├ /blog/category/senior-pet-care
+├   └ [+3 more paths]
+├ ○ /book-appointment                          161 B         103 kB
+├ ○ /concierge                                 179 B         111 kB
+├ ○ /contact                                   412 B         147 kB
+├ ○ /cremation-aftercare                     10.6 kB         158 kB
+├ ○ /hospice-palliative-care                 13.2 kB         160 kB
+├ ○ /icon.png                                    0 B            0 B
+├ ○ /in-home-diagnostics                     24.4 kB         171 kB
+├ ○ /in-home-pet-euthanasia                  14.6 kB         162 kB
+├ ● /locations/[city]                          161 B         103 kB
+├   ├ /locations/richmond
+├   ├ /locations/sugar-land
+├   ├ /locations/missouri-city
+├   └ [+6 more paths]
+├ ○ /mobile-vet-cypress-tx                     194 B         106 kB
+├ ○ /mobile-vet-fulshear-tx                    194 B         106 kB
+├ ○ /mobile-vet-houston-tx                     194 B         106 kB
+├ ○ /mobile-vet-katy-tx                        194 B         106 kB
+├ ○ /mobile-vet-missouri-city-tx               194 B         106 kB
+├ ○ /mobile-vet-richmond-tx                    194 B         106 kB
+├ ○ /mobile-vet-rosenberg-tx                   194 B         106 kB
+├ ○ /mobile-vet-stafford-tx                    194 B         106 kB
+├ ○ /mobile-vet-sugar-land-tx                  194 B         106 kB
+├ ○ /payment-options                         1.02 kB         109 kB
+├ ○ /privacy-policy                            161 B         103 kB
+├ ○ /robots.txt                                161 B         103 kB
+├ ○ /senior-geriatric-care                   12.9 kB         160 kB
+├ ○ /service-areas                             165 B         106 kB
+├ ○ /sick-pet-medical-care                     15 kB         162 kB
+├ ○ /sitemap.xml                               161 B         103 kB
+├ ○ /terms                                     161 B         103 kB
+└ ○ /wellness-preventive-care                12.5 kB         159 kB
++ First Load JS shared by all                 102 kB
+  ├ chunks/2494-778ab98fd186de95.js          46.1 kB
+  ├ chunks/7f243ccf-cc5c26756f4276a8.js      54.2 kB
+  └ other shared chunks (total)              2.08 kB
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

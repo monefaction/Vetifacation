@@ -1,0 +1,27 @@
+[
+  {
+    "url": "https://withcherry.com/veterinary",
+    "status": "200",
+    "exit": 0
+  },
+  {
+    "url": "https://withcherry.com/consumers",
+    "status": "200",
+    "exit": 0
+  },
+  {
+    "url": "https://www.carecredit.com/vetmed/",
+    "status": "200",
+    "exit": 0
+  },
+  {
+    "url": "https://www.carecredit.com/apply/",
+    "status": "200",
+    "exit": 0
+  },
+  {
+    "url": "https://vet.digitail.io/clinics/vetifaction",
+    "status": "200",
+    "exit": 0
+  }
+]

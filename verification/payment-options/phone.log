@@ -1,0 +1,9 @@
+(node:26) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+> vetifaction@0.4.0 check:phone
+> node scripts/verify-contact-phone.mjs
+
+(node:39) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Phone consistency passed: +1 (346) 558-0379 / tel:+13465580379; checked 393 authored files.

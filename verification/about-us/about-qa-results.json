@@ -1,0 +1,68 @@
+{
+  "results": [
+    {
+      "width": 320,
+      "contentParagraphs": 194,
+      "services": 8,
+      "faqs": 11,
+      "overflow": false,
+      "imagesLoaded": true,
+      "keyboard": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "contentParagraphs": 194,
+      "services": 8,
+      "faqs": 11,
+      "overflow": false,
+      "imagesLoaded": true,
+      "keyboard": true,
+      "errors": []
+    },
+    {
+      "width": 768,
+      "contentParagraphs": 194,
+      "services": 8,
+      "faqs": 11,
+      "overflow": false,
+      "imagesLoaded": true,
+      "keyboard": true,
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "contentParagraphs": 194,
+      "services": 8,
+      "faqs": 11,
+      "overflow": false,
+      "imagesLoaded": true,
+      "keyboard": true,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "contentParagraphs": 194,
+      "services": 8,
+      "faqs": 11,
+      "overflow": false,
+      "imagesLoaded": true,
+      "keyboard": true,
+      "errors": []
+    }
+  ],
+  "internalLinks": [
+    "/wellness-preventive-care",
+    "/sick-pet-medical-care",
+    "/in-home-diagnostics",
+    "/senior-geriatric-care",
+    "/hospice-palliative-care",
+    "/in-home-pet-euthanasia",
+    "/cremation-aftercare",
+    "/concierge",
+    "/payment-options",
+    "/service-areas"
+  ],
+  "contentComplete": true,
+  "engine": "Chromium, not physical Safari/iPhone"
+}

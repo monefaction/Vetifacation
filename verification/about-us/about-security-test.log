@@ -1,0 +1,44 @@
+(node:26) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+> vetifaction@0.4.0 test:security-compat
+> node --test tests/security/dependency-compat.test.cjs
+
+(node:39) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# (node:46) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: patched matcher supports legacy callable and modern named APIs
+ok 1 - patched matcher supports legacy callable and modern named APIs
+  ---
+  duration_ms: 30.503881
+  type: 'test'
+  ...
+# Subtest: Zod 4 retains visit form validation and rejects malformed fields
+ok 2 - Zod 4 retains visit form validation and rejects malformed fields
+  ---
+  duration_ms: 12.805807
+  type: 'test'
+  ...
+# Subtest: React Hook Form resolver reports Zod 4 field errors
+ok 3 - React Hook Form resolver reports Zod 4 field errors
+  ---
+  duration_ms: 9.549423
+  type: 'test'
+  ...
+# Subtest: Resend upgrade preserves HTML/text payload and idempotency without sending email
+ok 4 - Resend upgrade preserves HTML/text payload and idempotency without sending email
+  ---
+  duration_ms: 89.962603
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 816.773987

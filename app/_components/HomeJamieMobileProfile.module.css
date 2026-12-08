@@ -1,0 +1,15 @@
+/* Jamie handset biography: the established Laura/Victoria/Sam typography and cards are reused. */
+.hero.hero { height: clamp(285px, 80vw, 395px); background: #fff5e9; }
+.hero .heroBackground {
+  background: url('/technicians/jamie/03_jamie_mobile_background_approved.webp') center 33% / cover no-repeat;
+}
+.hero .heroPhoto {
+  object-fit: contain;
+  object-position: center bottom;
+  filter: drop-shadow(0 9px 13px rgba(7,62,65,.13));
+}
+.role.role { font-size: .78rem; }
+@media (max-width: 355px) {
+  .hero.hero { height: 278px; }
+  .role.role { font-size: .71rem; }
+}

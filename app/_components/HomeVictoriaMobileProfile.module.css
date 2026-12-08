@@ -1,0 +1,14 @@
+/* A photograph-first mobile hero specifically for Victoria; all biography
+   and card dimensions reuse Laura's approved mobile system. */
+.hero.hero { height: clamp(320px, 88vw, 395px); background: #e2f0fc; }
+.hero .heroBackground {
+  background: url('/technicians/victoria-03/03_victoria_mobile_background_approved.webp') center 42% / cover no-repeat;
+}
+.hero .heroPhoto {
+  object-fit: cover;
+  object-position: center top;
+  filter: drop-shadow(0 10px 14px rgba(7,62,65,.12));
+}
+@media (max-width: 355px) {
+  .hero.hero { height: 310px; }
+}

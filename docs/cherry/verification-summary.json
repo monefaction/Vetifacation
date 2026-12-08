@@ -1,0 +1,26 @@
+{
+  "node": "22.23.4",
+  "npm": "10.9.9",
+  "installation": "passed",
+  "typecheck": "passed",
+  "lint": "passed",
+  "production_build": "passed",
+  "footer_check": "passed",
+  "phone_check": "passed",
+  "concierge_source_check": "passed",
+  "payment_route_prerendered": true,
+  "h1_count": 1,
+  "faq_count": 12,
+  "metadata_unchanged": true,
+  "all_faq_questions_preserved": true,
+  "original_entries": 1197,
+  "changed_original_files": [
+    "Vetifaction_Updated/app/payment-options/page.tsx",
+    "Vetifaction_Updated/app/payment-options/payment-options.module.css"
+  ],
+  "original_files_removed": 0,
+  "browser_widget_and_navigation": "NOT VERIFIED: preview infrastructure injects unsupported Next.js --host argument",
+  "responsive_viewports": "NOT VERIFIED: 320,375,390,430,768,1024,1440",
+  "lighthouse": "not run",
+  "live_deployment": "not performed"
+}

@@ -1,0 +1,272 @@
+(node:83) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# PASS: editorial draft isolation, publication guard, existing post, 7 FAQs, 5 references, 4 local images, unique anchors and clean URLs.
+# (node:90) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: tests/unit/blog-editorial-draft.test.cjs
+ok 1 - tests/unit/blog-editorial-draft.test.cjs
+  ---
+  duration_ms: 406.744589
+  type: 'test'
+  ...
+# PASS 01 blog homepage hero still first
+# PASS 02 category section immediately precedes editorial section
+# PASS 03 featured rendered in editorial main column
+# PASS 04 sidebar included in same layout
+# PASS 05 featured story only shown unfiltered first page
+# PASS 06 published-only data from existing adapter
+# PASS 07 featured article uses existing filtered listing
+# PASS 08 only approved pricing article added to inventory
+# PASS 09 featured fallback link points to real service
+# PASS 10 featured CTA never advertises fake article
+# PASS 11 featured article dates conditional
+# PASS 12 featured reading time derives from article sections
+# PASS 13 Great Dane image from uploaded assets
+# PASS 14 meadow asset referenced
+# PASS 15 dog artwork is available
+# PASS 16 meadow artwork is available
+# PASS 17 sidebar search GET /blog
+# PASS 18 sidebar search keeps q
+# PASS 19 sidebar search keeps selected category
+# PASS 20 sidebar search keeps sort
+# PASS 21 sidebar search id does not collide with hero search
+# PASS 22 sidebar article records are props not mock array
+# PASS 23 sidebar article links point to real slug
+# PASS 24 sidebar uses real publication date
+# PASS 25 sidebar empty state when there are no published articles
+# PASS 26 newsletter does not save email or advertise live signup
+# PASS 27 newsletter has genuine contact route
+# PASS 28 popular categories from existing six taxonomy
+# PASS 29 popular category count derived from published data
+# PASS 30 popular categories link to approved category routes
+# PASS 31 editorial grid only on homepage, standard variant remains
+# PASS 32 editorial article cards use actual image and title
+# PASS 33 editorial cards link to existing articles
+# PASS 34 desktop listing uses batches of six with expandable take
+# PASS 35 latest listing still preserves pagination
+# PASS 36 latest listing still uses BlogToolbar
+# PASS 37 sidebar collapses from desktop to tablet and mobile
+# PASS 38 mobile feature text has narrow-screen rule
+# PASS 39 CSS no global h1 or header overrides
+# PASS 40 TSX parses: app/blog/page.tsx
+# PASS 41 TSX parses: app/blog/_components/FeaturedArticle.tsx
+# PASS 42 TSX parses: app/blog/_components/BlogSidebar.tsx
+# PASS 43 TSX parses: app/blog/_components/BlogGrid.tsx
+# 43/43 focused checks passed (source checks, not live browser).
+# (node:91) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: tests/unit/blog-featured-sidebar.test.cjs
+ok 2 - tests/unit/blog-featured-sidebar.test.cjs
+  ---
+  duration_ms: 365.78634
+  type: 'test'
+  ...
+# PASS 01 Dog Care keyword includes dog
+# PASS 02 Dog Care keyword includes puppy
+# PASS 03 Cat Care keyword includes cat
+# PASS 04 Cat Care keyword includes kitten
+# PASS 05 Cat Care keyword excludes education/medication false positive
+# PASS 06 Ordinary substring search still works for quality-of-life
+# PASS 07 Multiword trimmed query still works
+# PASS 08 Search and category combine
+# PASS 09 Bad category produces zero not all
+# PASS 10 Featured excluded from latest grid
+# PASS 11 Grid starts with six regular articles
+# PASS 12 Load more shows first six plus next six
+# PASS 13 Load more never duplicates posts
+# PASS 14 Numbered page 2 works
+# PASS 15 Invalid page 100 is not valid
+# PASS 16 Invalid take rejected
+# PASS 17 Expanded URL preserves active filters
+# PASS 18 Paged URL preserves active filters
+# PASS 19 Blog order hero/categories/featured/latest/sidebar
+# PASS 20 Blog sidebar renders once
+# PASS 21 Search GET preserves filters
+# PASS 22 Sidebar search GET preserves filters
+# PASS 23 Newsletter does not claim unconfigured subscription
+# PASS 24 Recent articles only use provided published array
+# PASS 25 Popular category counts derive from published data
+# PASS 26 No fabricated article titles/dates/counts
+# PASS 27 Visual fallback explicitly links to services, never fake /blog posts
+# PASS 28 No fallback appears on filtered empty result
+# PASS 29 Six genuine care services represented as empty-state
+# PASS 30 Empty-state care image files all exist
+# PASS 31 Screenshot user-supplied hero image assets retained
+# PASS 32 User-supplied featured artwork retained
+# PASS 33 User category icons all exist
+# PASS 34 All 8 visual category cards defined
+# PASS 35 Only six canonical category routes preserved
+# PASS 36 Dog/cat cards keyword searches not fake category pages
+# PASS 37 Category landing indexable only when has published content and no filters
+# PASS 38 Filtered category variants canonicalize to real base
+# PASS 39 No old !sort bug
+# PASS 40 Orange CTA uses existing Vetifaction dog-cat photo
+# PASS 41 CTA preserves canonical booking configuration
+# PASS 42 CTA retains services and contact links
+# PASS 43 CTA responsive CSS
+# PASS 44 Latest cards responsive 3->2 across desktop/mobile
+# PASS 45 Responsive sidebar 2->1 mobile
+# PASS 46 User-approved pricing article registered
+# PASS 47 No CMS or database integration invented
+# PASS 48 Actual URL forms preserve GET semantics
+# PASS 49 Search filter form includes sorting and category
+# PASS 50 Numbered pagination present
+# PASS 51 TS/TSX syntax parses app/blog/page.tsx
+# PASS 52 TS/TSX syntax parses app/blog/category/[slug]/page.tsx
+# PASS 53 TS/TSX syntax parses app/blog/_components/BlogGrid.tsx
+# PASS 54 TS/TSX syntax parses app/blog/_components/BlogFinalCTA.tsx
+# PASS 55 TS/TSX syntax parses lib/blog/get-posts.ts
+# 55/55 blog full-page focused checks passed. Runtime Next.js tests require npm dependencies.
+# (node:92) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: tests/unit/blog-full-page-qa.test.cjs
+ok 3 - tests/unit/blog-full-page-qa.test.cjs
+  ---
+  duration_ms: 499.586073
+  type: 'test'
+  ...
+# PASS 01 initial batch six
+# PASS 02 default batch six
+# PASS 03 valid 6
+# PASS 04 valid 12
+# PASS 05 valid 18
+# PASS 06 valid 60
+# PASS 07 invalid 0
+# PASS 08 invalid -1
+# PASS 09 invalid 5
+# PASS 10 invalid 7
+# PASS 11 invalid 0x24
+# PASS 12 invalid 6.1
+# PASS 13 invalid 61
+# PASS 14 invalid 66
+# PASS 15 invalid Infinity
+# PASS 16 invalid a
+# PASS 17 invalid 999999999999999999999999
+# PASS 18 first visible six after reserved featured
+# PASS 19 expanded twelve append six without duplication
+# PASS 20 filtered result does not exclude first search match
+# PASS 21 expand preserves search category sort
+# PASS 22 default take omits redundant parameter
+# PASS 23 regular numbered page still preserves filters
+# PASS 24 latest section placed after feature
+# PASS 25 no duplicate sidebar rendering
+# PASS 26 compact screenshot-inspired filter pills
+# PASS 27 full filtering still accessible
+# PASS 28 real expanding load more link
+# PASS 29 limit 60 prevents endless same-link loop
+# PASS 30 numbered pages retained
+# PASS 31 untrusted invalid take rejected
+# PASS 32 expanded query flagged noindex
+# PASS 33 six-card actual data rendering not screenshots
+# PASS 34 full image/title/link accessible
+# PASS 35 reading time derives from actual article content
+# PASS 36 date conditional, no hardcoded samples
+# PASS 37 right sidebar search recent newsletter categories retained
+# PASS 38 newsletter does not fake a signup
+# PASS 39 responsive layout 3 to 2 to 1-column sidebar
+# PASS 40 published-only source
+# PASS 41 source registers approved pricing article
+# PASS 42 empty article has no fake duration
+# PASS 43 article text calculates minute estimate
+# PASS 44 reading time grows with actual content
+# PASS 45 valid TypeScript syntax app/blog/page.tsx
+# PASS 46 valid TypeScript syntax app/blog/_components/BlogGrid.tsx
+# PASS 47 valid TypeScript syntax lib/blog/listing.ts
+# PASS 48 valid TypeScript syntax lib/blog/reading-minutes.ts
+# 48/48 focused checks passed (not a live Next.js production build).
+# (node:98) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: tests/unit/blog-latest-sidebar-refinement.test.cjs
+ok 4 - tests/unit/blog-latest-sidebar-refinement.test.cjs
+  ---
+  duration_ms: 455.533892
+  type: 'test'
+  ...
+# PASS 01 actual publication guard accepts complete reviewed record
+# PASS 02 actual publication guard blocks drafts
+# PASS 03 actual publication guard rejects missing reviewer
+# PASS 04 actual publication guard rejects missing references
+# PASS 05 actual publication guard rejects missing review date
+# PASS 06 six real approved category slugs retained
+# PASS 07 draft never included
+# PASS 08 undated published entry excluded
+# PASS 09 published entries newest first
+# PASS 10 published count correct
+# PASS 11 homepage featured reserved
+# PASS 12 homepage featured excluded from listing
+# PASS 13 homepage page one correct size
+# PASS 14 homepage pages computed without featured
+# PASS 15 homepage final page correct
+# PASS 16 pagination pages contain unique entries
+# PASS 17 homepage page 5 invalid
+# PASS 18 query matches title insensitive
+# PASS 19 query matches summary insensitive
+# PASS 20 query matches category label
+# PASS 21 category filtering accurate
+# PASS 22 category + query intersection
+# PASS 23 category + unrelated query produces zero
+# PASS 24 invalid category does not fall back to all
+# PASS 25 search includes featured post
+# PASS 26 searched featured article can appear in result grid
+# PASS 27 category featured omitted from list
+# PASS 28 category page 2 receives correct count
+# PASS 29 category search has no excluded feature
+# PASS 30 oldest sort reverses list
+# PASS 31 oldest sort across pages stays stable
+# PASS 32 empty collection supports page 1
+# PASS 33 empty collection page 2 invalid
+# PASS 34 invalid page number 0
+# PASS 35 invalid page number negative
+# PASS 36 invalid page number decimal
+# PASS 37 invalid page number alpha
+# PASS 38 unsafe integer rejected
+# PASS 39 empty page defaults 1
+# PASS 40 valid page 2
+# PASS 41 sort whitelist oldest
+# PASS 42 unknown sort defaults latest
+# PASS 43 query trims whitespace
+# PASS 44 query length limited 120
+# PASS 45 default homepage URL
+# PASS 46 filters and sort retained on next page
+# PASS 47 page 1 omits redundant page parameter
+# PASS 48 home category & sort form uses GET
+# PASS 49 home category form has all six options via map
+# PASS 50 home sort control exists
+# PASS 51 home search preserves category
+# PASS 52 home search preserves oldest sort
+# PASS 53 home numbered links have aria-current
+# PASS 54 home rejects invalid page
+# PASS 55 category search uses published-only filter
+# PASS 56 category search form remains accessible with no posts
+# PASS 57 category search preserves sort
+# PASS 58 category numbered links have aria-current
+# PASS 59 category page rejects invalid page
+# PASS 60 pricing article publishes without fabricated review
+# PASS 61 booking config untouched by blog code
+# PASS 62 TS/TSX parses: lib/blog/listing.ts
+# PASS 63 TS/TSX parses: app/blog/page.tsx
+# PASS 64 TS/TSX parses: app/blog/_components/BlogHero.tsx
+# PASS 65 TS/TSX parses: app/blog/_components/BlogSearch.tsx
+# PASS 66 TS/TSX parses: app/blog/_components/BlogToolbar.tsx
+# PASS 67 TS/TSX parses: app/blog/_components/BlogPagination.tsx
+# PASS 68 TS/TSX parses: app/blog/category/[slug]/page.tsx
+# PASS 69 TS/TSX parses: app/blog/category/[slug]/_components/CategoryPagination.tsx
+# 69/69 focused tests passed. These are synthetic in-memory tests; they are NOT browser/production build QA.
+# (node:100) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: tests/unit/blog-search-filter-pagination.test.cjs
+ok 5 - tests/unit/blog-search-filter-pagination.test.cjs
+  ---
+  duration_ms: 536.870028
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 556.661281

@@ -1,0 +1,623 @@
+{
+  "results": [
+    {
+      "width": 320,
+      "height": 568,
+      "status": 200,
+      "initial": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 146,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 148,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "loaded": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 146,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 148,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0.019365896910955166
+      },
+      "broken": [],
+      "menu": {
+        "bottom": 542,
+        "viewport": 568,
+        "scrollable": true
+      },
+      "errors": []
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "status": 200,
+      "initial": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 166,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 168,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "loaded": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 166,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 168,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0.03392712508307563
+      },
+      "broken": [],
+      "menu": {
+        "bottom": 614,
+        "viewport": 640,
+        "scrollable": true
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "initial": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 181,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 183,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "loaded": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 181,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 183,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0.04411624579426361
+      },
+      "broken": [],
+      "menu": {
+        "bottom": 812,
+        "viewport": 844,
+        "scrollable": false
+      },
+      "errors": [],
+      "rotated": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 218,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 220,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0.04411624579426361
+      },
+      "text125": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 178,
+            "height": 58,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 180,
+            "height": 60,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0.04411624579426361
+      }
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "status": 200,
+      "initial": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 201,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 203,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "loaded": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 201,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 203,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0.052653810027578504
+      },
+      "broken": [],
+      "menu": {
+        "bottom": 798.5,
+        "viewport": 932,
+        "scrollable": false
+      },
+      "errors": []
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "status": 200,
+      "initial": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 218,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 220,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "loaded": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 218,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 220,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "broken": [],
+      "menu": {
+        "bottom": 349,
+        "viewport": 375,
+        "scrollable": true
+      },
+      "errors": []
+    },
+    {
+      "width": 700,
+      "height": 700,
+      "status": 200,
+      "initial": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 218,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 220,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "loaded": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 218,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 220,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "broken": [],
+      "menu": {
+        "bottom": 674,
+        "viewport": 700,
+        "scrollable": true
+      },
+      "errors": []
+    },
+    {
+      "width": 701,
+      "height": 700,
+      "status": 200,
+      "initial": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 218,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 220,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "loaded": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 218,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 220,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "broken": [],
+      "menu": {
+        "bottom": 674,
+        "viewport": 700,
+        "scrollable": true
+      },
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "initial": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 218,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 220,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "loaded": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 218,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 220,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "broken": [],
+      "menu": null,
+      "errors": []
+    },
+    {
+      "width": 900,
+      "height": 800,
+      "status": 200,
+      "initial": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 218,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 220,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "loaded": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 218,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 220,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "broken": [],
+      "menu": null,
+      "errors": []
+    },
+    {
+      "width": 901,
+      "height": 800,
+      "status": 200,
+      "initial": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 218,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 220,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "loaded": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 218,
+            "height": 46,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 220,
+            "height": 48,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "broken": [],
+      "menu": null,
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "status": 200,
+      "initial": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 0,
+            "height": 0,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 0,
+            "height": 0,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "loaded": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 0,
+            "height": 0,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 0,
+            "height": 0,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "broken": [],
+      "menu": null,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "initial": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 0,
+            "height": 0,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 0,
+            "height": 0,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "loaded": {
+        "overflow": [],
+        "cta": [
+          {
+            "text": "Call Vetifaction",
+            "width": 0,
+            "height": 0,
+            "overflow": false
+          },
+          {
+            "text": "Book an Appointment",
+            "width": 0,
+            "height": 0,
+            "overflow": false
+          }
+        ],
+        "h1": 1,
+        "cls": 0
+      },
+      "broken": [],
+      "menu": null,
+      "errors": []
+    }
+  ],
+  "failures": []
+}

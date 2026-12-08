@@ -1,0 +1,190 @@
+/* All styling is scoped to the blog homepage hero; global site styles remain intact. */
+.hero {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  overflow: hidden;
+  background: radial-gradient(ellipse 80% 70% at 75% 43%, #fffdf9 0%, transparent 80%),
+    linear-gradient(106deg, #fffaf3 0%, #fcf8ef 56%, #faf6ed 100%);
+}
+
+.inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
+  align-items: center;
+  width: min(100%, 1520px);
+  min-height: clamp(560px, 44vw, 690px);
+  margin: 0 auto;
+  padding: 55px clamp(24px, 4vw, 76px) 62px;
+}
+
+.copy {
+  position: relative;
+  z-index: 5;
+  min-width: 0;
+  padding: 6px 0 5px;
+}
+
+.eyebrow {
+  margin: 0 0 20px;
+  font-family: var(--font-lora), Georgia, serif;
+  font-size: clamp(12px, 1.15vw, 17px);
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.19em;
+  text-transform: uppercase;
+  color: #f56820;
+}
+
+.heading {
+  max-width: 770px;
+  margin: 0;
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: clamp(60px, 5.2vw, 91px);
+  font-weight: 600;
+  line-height: 0.89;
+  letter-spacing: -0.038em;
+  text-wrap: balance;
+  color: #123d57;
+}
+
+.description {
+  max-width: 650px;
+  margin: 22px 0 0;
+  font-family: var(--font-lora), Georgia, serif;
+  font-size: clamp(15px, 1.25vw, 19px);
+  font-weight: 400;
+  line-height: 1.68;
+  color: #586371;
+}
+
+.searchForm { position: relative; width: min(100%, 670px); margin-top: 28px; }
+.searchShell {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  min-height: 70px;
+  gap: 14px;
+  padding: 5px 6px 5px 26px;
+  background: #fff;
+  border: 1px solid #e9ddd0;
+  border-radius: 999px;
+  box-shadow: 0 8px 28px rgba(33, 54, 54, 0.035);
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+.searchShell:focus-within { border-color: #f47a27; box-shadow: 0 0 0 3px rgba(244, 122, 39, 0.16); }
+.searchLeadingIcon { flex: 0 0 auto; width: 23px; height: 23px; color: #84909b; }
+.searchInput {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 52px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  color: #123d57;
+  font-family: var(--font-lora), Georgia, serif;
+  font-size: 15px;
+}
+.searchInput::placeholder { color: #788697; opacity: 1; }
+.searchButton {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  padding: 0;
+  color: #fff;
+  background: #ff6b13;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 150ms ease, background 150ms ease;
+}
+.searchButton:hover { background: #e8600f; transform: scale(1.025); }
+.searchButton:focus-visible { outline: 3px solid #123d57; outline-offset: 3px; }
+.searchButtonIcon { width: 26px; height: 26px; }
+.clearLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 6px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #12515b;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.clearLink:focus-visible { outline: 3px solid #f47a27; outline-offset: 3px; }
+
+.art {
+  position: relative;
+  align-self: end;
+  width: calc(100% + 45px);
+  height: clamp(490px, 38vw, 600px);
+  margin: 0 -48px -62px -7px;
+  pointer-events: none;
+}
+.decoration, .dog { position: absolute; display: block; height: auto; user-select: none; }
+.softBackdrop { z-index: 0; top: 22%; left: -8%; width: 106%; opacity: 0.51; }
+.sageBackdrop { z-index: 0; top: 10%; left: 9%; width: 76%; opacity: 0.42; }
+.branchLeft { z-index: 1; top: 32%; left: 4%; width: 21%; opacity: 0.35; transform: rotate(-17deg); }
+.branchRight { z-index: 1; top: 58%; right: -1%; width: 14%; opacity: 0.42; transform: rotate(14deg); }
+.whiteDog { z-index: 3; bottom: -4px; left: -8%; width: 67%; }
+.goldenDog { z-index: 2; bottom: -5px; right: -5%; width: 74%; }
+.quote { position: absolute; z-index: 4; top: 7%; right: 1%; width: 27%; }
+.quoteImage { display: block; width: 100%; height: auto; }
+.quoteHeart { display: block; width: 24%; height: auto; margin: -6% 0 0 44%; }
+
+@media (min-width: 1500px) {
+  .art { width: calc(100% + 85px); margin-right: -75px; }
+  .heading { font-size: 94px; }
+}
+
+@media (max-width: 1199px) and (min-width: 901px) {
+  .inner { grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr); min-height: 590px; padding: 44px 38px 48px; }
+  .heading { font-size: clamp(58px, 5.75vw, 73px); }
+  .art { height: 500px; margin-bottom: -48px; margin-right: -35px; }
+  .quote { top: 3%; width: 26%; right: 6%; }
+}
+
+@media (max-width: 900px) {
+  .inner { display: flex; flex-direction: column; align-items: stretch; min-height: 0; padding: 56px 34px 0; }
+  .copy { width: 100%; }
+  .heading { max-width: 780px; font-size: clamp(58px, 8vw, 80px); }
+  .description { max-width: 720px; font-size: 17px; }
+  .searchForm { max-width: 650px; }
+  .art { align-self: center; width: min(100%, 690px); height: clamp(365px, 62vw, 505px); margin: 12px 0 0; }
+  .whiteDog { left: 0; width: 58%; }
+  .goldenDog { right: -2%; width: 65%; }
+  .quote { right: 1%; top: 3%; width: 27%; }
+}
+
+@media (max-width: 639px) {
+  .inner { padding: 38px 20px 0; }
+  .eyebrow { font-size: 12px; letter-spacing: 0.15em; margin-bottom: 14px; }
+  .heading { max-width: 560px; font-size: clamp(46px, 10.7vw, 63px); line-height: 0.94; letter-spacing: -0.025em; }
+  .desktopBreak { display: none; }
+  .description { margin-top: 18px; font-size: 14px; line-height: 1.65; }
+  .searchForm { width: 100%; margin-top: 22px; }
+  .searchShell { min-height: 60px; gap: 9px; padding: 5px 5px 5px 15px; }
+  .searchLeadingIcon { width: 19px; height: 19px; }
+  .searchInput { height: 44px; font-size: 12px; }
+  .searchButton { width: 49px; height: 49px; }
+  .searchButtonIcon { width: 22px; height: 22px; }
+  .art { width: calc(100% + 22px); height: clamp(252px, 75vw, 390px); margin: 18px -11px 0; }
+  .softBackdrop { top: 14%; width: 104%; }
+  .sageBackdrop { top: 7%; left: 13%; width: 77%; }
+  .whiteDog { left: -3%; width: 63%; }
+  .goldenDog { right: -4%; width: 71%; }
+  .quote { top: 1%; right: 0; width: 28%; }
+  .quoteHeart { width: 24%; }
+  .branchLeft { left: 1%; top: 29%; width: 23%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .searchShell, .searchButton { transition: none; }
+}

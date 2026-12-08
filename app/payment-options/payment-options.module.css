@@ -1,0 +1,759 @@
+.page {
+  background: #fffdf8;
+  color: #234d47;
+  padding: 32px 0 64px;
+}
+.container {
+  width: min(1240px, calc(100% - 48px));
+  margin: auto;
+}
+.page h1,
+.page h2,
+.page h3,
+.page h4 {
+  color: #123f3d;
+  text-wrap: balance;
+}
+.page h1 {
+  font-size: clamp(40px, 4.5vw, 62px);
+  line-height: 1.04;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  margin: 18px 0 24px;
+}
+.page h2 {
+  font-size: clamp(32px, 3.3vw, 44px);
+  line-height: 1.12;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 8px 0 18px;
+}
+.page p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+.page .eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #28766b;
+  line-height: 1.7;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  position: relative;
+  border-radius: 30px;
+  background: linear-gradient(120deg, #fff8e9 15%, #f5f6e9 60%, #e4f3e8);
+  padding: 52px 38px;
+  overflow: hidden;
+  border: 1px solid #e9eadc;
+}
+.heroCopy {
+  z-index: 1;
+}
+.heroCopy > p:not(.eyebrow) {
+  max-width: 550px;
+}
+.heroArt {
+  position: relative;
+  min-width: 0;
+}
+.heroPets {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: auto;
+}
+.heroLeaves {
+  position: absolute;
+  width: 42%;
+  height: auto;
+  right: -10%;
+  bottom: 2%;
+  opacity: 0.4;
+}
+.heroHeart {
+  position: absolute;
+  width: 60px;
+  height: auto;
+  top: 0;
+  right: 8%;
+  transform: rotate(12deg);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+}
+.actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-decoration: none;
+  text-align: center;
+  transition: background 0.15s;
+}
+.actions img {
+  flex-shrink: 0;
+  object-fit: contain;
+}
+.actions .call {
+  background: #bf5716;
+  color: #fff;
+  border: 1px solid #bf5716;
+}
+.call small {
+  display: block;
+  font-size: 10px;
+}
+.actions .book {
+  background: #fff;
+  color: #164f48;
+  border: 1px solid #a8c5b7;
+}
+.actions .call:hover {
+  background: #c65813;
+}
+.actions .book:hover {
+  background: #edf7f2;
+}
+.page a:focus-visible {
+  outline: 3px solid #137e75;
+  outline-offset: 5px;
+}
+.insurance,
+.financing {
+  padding: 58px 16px 0;
+}
+.sectionIntro {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  max-width: 980px;
+  margin-bottom: 28px;
+}
+.sectionIntro > img {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  flex-shrink: 0;
+  margin-top: 12px;
+}
+.process {
+  background: #fff;
+  border: 1px solid #dfe9e1;
+  border-radius: 24px;
+  padding: 30px;
+  box-shadow: 0 12px 36px #123f3d08;
+}
+.process > h3 {
+  font-size: 29px;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+.steps {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 28px;
+}
+.steps li {
+  position: relative;
+  min-width: 0;
+}
+.stepVisual {
+  position: relative;
+  width: 88px;
+  margin: 0 auto 20px;
+}
+.stepVisual img {
+  width: 88px;
+  height: 88px;
+}
+.number {
+  position: absolute;
+  z-index: 1;
+  top: -10px;
+  left: -12px;
+  background: #087b60;
+  color: #fff;
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  border: 3px solid white;
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+.steps h4 {
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+.steps p {
+  font-size: 12px;
+  line-height: 1.8;
+}
+.arrow {
+  position: absolute;
+  right: -23px;
+  top: 27px;
+  font-size: 25px;
+  color: #6d9990;
+}
+.note {
+  display: flex;
+  gap: 13px;
+  background: #edf6f0;
+  border: 1px solid #dbeade;
+  padding: 18px 20px;
+  border-radius: 14px;
+  margin-top: 28px;
+}
+.note > img {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+}
+.note h4 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+.note p,
+.financeNote {
+  font-size: 12px;
+  line-height: 1.8;
+}
+.intro {
+  max-width: 850px;
+}
+.financeGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 28px;
+}
+.financeCard {
+  padding: 32px;
+  border: 1px solid #e7e9df;
+  border-radius: 22px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 28px #123f3d06;
+}
+.cherry {
+  background: linear-gradient(135deg, #fff1f6, #fffafb);
+}
+.carecredit {
+  background: linear-gradient(135deg, #eaf7ed, #f9fdfa);
+}
+.financeCard .provider {
+  font-family: Arial, sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -1.4px;
+  margin-bottom: 22px;
+}
+.provider img {
+  width: auto;
+  height: 45px;
+  max-width: 190px;
+  object-fit: contain;
+  object-position: left center;
+}
+.cherry .provider {
+  color: #34212f;
+}
+.carecredit .provider {
+  color: #187648;
+}
+.financeCard h4 {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+.financeCard p {
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+.financeActions {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+.financeActions a {
+  display: inline-flex;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 999px;
+  min-height: 46px;
+  padding: 12px 20px;
+  font-size: 12px;
+  line-height: 1.6;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid #b4cbbb;
+  background: #fff;
+  color: #204c42;
+}
+.cherry .financeActions a:first-child {
+  background: #b51359;
+  border-color: #b51359;
+  color: #fff;
+}
+.carecredit .financeActions a:first-child {
+  background: #08775a;
+  border-color: #08775a;
+  color: #fff;
+}
+.financeActions a:hover {
+  filter: brightness(0.94);
+}
+.financeNote {
+  margin-top: 20px;
+  border-left: 3px solid #609b82;
+  background: #f0f6ef;
+  padding: 16px 20px;
+  border-radius: 7px;
+}
+.commitment {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  align-items: start;
+  gap: 28px;
+  background: #faf5e9;
+  padding: 36px;
+  border: 1px solid #ece6d8;
+  border-radius: 24px;
+  margin: 48px 16px;
+}
+.commitment > img {
+  width: 110px;
+  height: 110px;
+}
+.commitment h2 {
+  font-size: clamp(30px, 3vw, 40px);
+}
+.commitment p:not(.eyebrow) {
+  font-size: 14px;
+  margin-top: 12px;
+}
+.cta {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 28px;
+  padding: 36px 30px;
+  background: linear-gradient(115deg, #123f3d, #14594d 65%, #1b654c);
+  color: #fff;
+  display: grid;
+  grid-template-columns: 0.85fr 1.3fr 0.45fr;
+  gap: 20px;
+  align-items: center;
+}
+.cta h2 {
+  color: #fff;
+  font-size: clamp(32px, 3vw, 42px);
+}
+.cta .eyebrow {
+  color: #c9e8d2;
+}
+.ctaCopy > p:not(.eyebrow) {
+  color: #f0f7f2;
+  font-size: 14px;
+}
+.ctaPets {
+  align-self: end;
+}
+.ctaPets > img {
+  width: 100%;
+  height: auto;
+}
+.ctaLeaves {
+  position: absolute;
+  left: 0;
+  bottom: -40px;
+  width: 130px;
+  height: auto;
+  opacity: 0.35;
+  z-index: -1;
+}
+.cta .actions {
+  gap: 8px;
+}
+.cta .actions a {
+  padding: 10px 15px;
+}
+.cta a:focus-visible {
+  outline-color: #ffd479;
+}
+.slogan > img:first-child {
+  width: 52px;
+  height: auto;
+  margin: 0 auto 14px;
+}
+.slogan > img:last-child {
+  width: 180px;
+  height: auto;
+}
+@media (max-width: 1100px) {
+  .hero {
+    padding: 36px 28px;
+  }
+  .steps {
+    gap: 20px;
+  }
+  .process {
+    padding: 24px;
+  }
+  .arrow {
+    right: -20px;
+  }
+  .cta {
+    grid-template-columns: 0.8fr 1.2fr;
+  }
+  .slogan {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+  .slogan > img:first-child {
+    margin: 0;
+    width: 40px;
+  }
+  .slogan > img:last-child {
+    width: 155px;
+  }
+}
+@media (max-width: 900px) {
+  .steps {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .steps li {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    column-gap: 22px;
+  }
+  .stepVisual {
+    grid-row: span 2;
+    width: 72px;
+    margin: 4px 0 0;
+  }
+  .stepVisual img {
+    width: 72px;
+    height: 72px;
+  }
+  .steps h4 {
+    margin: 0 0 6px;
+    font-size: 25px;
+    text-wrap: initial;
+  }
+  .steps p {
+    font-size: 13px;
+  }
+  .arrow {
+    right: auto;
+    left: 27px;
+    top: auto;
+    bottom: -28px;
+    transform: rotate(90deg);
+    font-size: 22px;
+  }
+  .financeCard {
+    padding: 24px;
+  }
+}
+@media (max-width: 700px) {
+  .page {
+    padding: 18px 0 40px;
+  }
+  .container {
+    width: calc(100% - 28px);
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 30px 22px 12px;
+    border-radius: 22px;
+    gap: 20px;
+  }
+  .page h1 {
+    font-size: clamp(37px, 8.7vw, 54px);
+  }
+  .page p {
+    font-size: 14px;
+  }
+  .heroArt {
+    max-width: 480px;
+    width: 100%;
+    margin: auto;
+  }
+  .heroHeart {
+    width: 42px;
+    right: 10%;
+  }
+  .actions {
+    gap: 10px;
+  }
+  .actions a {
+    flex: 1 1 180px;
+  }
+  .insurance,
+  .financing {
+    padding: 36px 4px 0;
+  }
+  .sectionIntro {
+    gap: 12px;
+  }
+  .sectionIntro > img {
+    width: 42px;
+    height: 42px;
+    margin-top: 3px;
+  }
+  .sectionIntro h2 {
+    font-size: 32px;
+  }
+  .sectionIntro p:not(.eyebrow) {
+    margin-left: -54px;
+    margin-top: 18px;
+  }
+  .process {
+    padding: 24px 18px;
+  }
+  .process > h3 {
+    font-size: 27px;
+  }
+  .steps li {
+    grid-template-columns: 64px 1fr;
+    gap: 0 18px;
+  }
+  .stepVisual,
+  .stepVisual img {
+    width: 60px;
+    height: 60px;
+  }
+  .number {
+    width: 25px;
+    height: 25px;
+    left: -5px;
+    top: -9px;
+  }
+  .steps p {
+    font-size: 12px;
+  }
+  .steps h4 {
+    font-size: 23px;
+  }
+  .arrow {
+    left: 20px;
+  }
+  .note {
+    padding: 15px 12px;
+    gap: 8px;
+  }
+  .note p {
+    font-size: 12px;
+  }
+  .financeGrid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .financeActions {
+    align-items: stretch;
+  }
+  .financeActions a {
+    font-size: 11px;
+    padding: 12px 16px;
+  }
+  .commitment {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin: 34px 4px;
+    padding: 26px 22px;
+  }
+  .commitment > img {
+    width: 72px;
+    height: 72px;
+  }
+  .cta {
+    grid-template-columns: 1fr;
+    gap: 26px;
+    padding: 30px 22px 22px;
+  }
+  .ctaCopy {
+    grid-row: 1;
+  }
+  .ctaPets {
+    width: 100%;
+    max-width: 390px;
+    margin: auto;
+  }
+  .slogan {
+    grid-column: auto;
+  }
+}
+
+/* Keep intrinsic text widths from widening grids after fonts load or text zoom. */
+.heroCopy,
+.ctaCopy,
+.financeCard,
+.sectionIntro > div,
+.note > div,
+.commitment > div {
+  min-width: 0;
+}
+.page h1,
+.page h2,
+.page h3,
+.page h4 {
+  overflow-wrap: anywhere;
+}
+.actions a,
+.financeActions a {
+  min-width: 0;
+  max-width: 100%;
+}
+.financeActions svg {
+  flex-shrink: 0;
+}
+.heroPets {
+  aspect-ratio: 3 / 2;
+}
+.ctaPets > img {
+  aspect-ratio: 950 / 601;
+}
+@media (max-width: 900px) {
+  .steps li {
+    grid-template-columns: 80px minmax(0, 1fr);
+  }
+}
+@media (max-width: 700px) {
+  .steps li {
+    grid-template-columns: 64px minmax(0, 1fr);
+  }
+}
+
+/* Payment Options FAQs: native disclosure controls require no client JavaScript. */
+.faq {
+  margin: 0 16px 48px;
+}
+.faqIntro {
+  max-width: 850px;
+  margin-bottom: 24px;
+}
+.faqList {
+  display: grid;
+  gap: 12px;
+}
+.faqItem {
+  min-width: 0;
+  border: 1px solid #dfe9e1;
+  border-radius: 16px;
+  background: #fff;
+}
+.faqItem summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 64px;
+  padding: 18px 22px;
+  cursor: pointer;
+  list-style: none;
+}
+.faqItem summary::-webkit-details-marker {
+  display: none;
+}
+.faqItem summary::after {
+  content: "+";
+  flex: 0 0 24px;
+  color: #28766b;
+  font: 24px/1 Arial, sans-serif;
+  text-align: center;
+}
+.faqItem[open] summary::after {
+  content: "−";
+}
+.faqItem summary:focus-visible {
+  outline: 3px solid #137e75;
+  outline-offset: 3px;
+  border-radius: 16px;
+}
+.faqItem h3 {
+  min-width: 0;
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-wrap: initial;
+  margin: 0;
+}
+.faqAnswer {
+  padding: 0 22px 20px;
+}
+.faqAnswer p + p {
+  margin-top: 12px;
+}
+.faqHelp {
+  margin-top: 24px;
+  padding: 20px 22px;
+  border-radius: 16px;
+  background: #faf5e9;
+}
+.faqHelp p + p {
+  margin-top: 8px;
+}
+.faqHelp a {
+  color: #164f48;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 700px) {
+  .faq {
+    margin: 0 4px 34px;
+  }
+  .faqItem summary {
+    gap: 12px;
+    padding: 16px;
+  }
+  .faqItem h3 {
+    font-size: 21px;
+  }
+  .faqAnswer {
+    padding: 0 16px 18px;
+  }
+  .faqHelp {
+    padding: 18px 16px;
+  }
+}
+
+.calculatorSection {
+  margin: 36px 0;
+  padding: clamp(12px, 3vw, 32px);
+  border: 1px solid #e9eadc;
+  border-radius: 24px;
+  background: #fffaf0;
+  min-width: 0;
+}
+.page .calculatorDisclosure { font-size: 13px; line-height: 1.7; margin-top: 20px; }

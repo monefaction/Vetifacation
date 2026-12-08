@@ -1,0 +1,125 @@
+(node:87) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+> vetifaction@0.4.0 build
+> node scripts/prepare-production-build.mjs && next build
+
+(node:100) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Removed previous .next build output to prevent stale-manifest/module errors.
+Node.js 22 verified; clean Next.js production build may begin.
+(node:108) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+   ▲ Next.js 15.5.28
+
+   Creating an optimized production build ...
+(node:131) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:152) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:173) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ Compiled successfully in 32.4s
+   Linting and checking validity of types ...
+(node:194) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:200) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+   Collecting page data ...
+(node:220) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:243) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:221) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:218) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:219) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:237) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:250) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:244) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+   Generating static pages (0/52) ...
+(node:301) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:283) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:289) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:282) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:291) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:314) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:302) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:309) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+   Generating static pages (13/52) 
+   Generating static pages (26/52) 
+   Generating static pages (39/52) 
+ ✓ Generating static pages (52/52)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                         Size  First Load JS
+┌ ○ /                                            15.5 kB         171 kB
+├ ○ /_not-found                                    161 B         103 kB
+├ ○ /about                                         620 B         112 kB
+├ ○ /accessibility                                 161 B         103 kB
+├ ƒ /api/contact                                   161 B         103 kB
+├ ƒ /api/visit-request                             161 B         103 kB
+├ ○ /apple-icon.png                                  0 B            0 B
+├ ƒ /blog                                        1.97 kB         114 kB
+├ ● /blog/[slug]                                 1.76 kB         122 kB
+├   └ /blog/in-home-pet-euthanasia-cost-houston
+├ ● /blog/category/[slug]                          180 B         112 kB
+├   ├ /blog/category/pet-health-wellness
+├   ├ /blog/category/mobile-veterinary-care
+├   ├ /blog/category/senior-pet-care
+├   └ [+3 more paths]
+├ ○ /book-appointment                              161 B         103 kB
+├ ○ /concierge                                     180 B         112 kB
+├ ○ /contact                                       413 B         148 kB
+├ ○ /cremation-aftercare                         10.6 kB         158 kB
+├ ○ /hospice-palliative-care                     13.2 kB         161 kB
+├ ○ /icon.png                                        0 B            0 B
+├ ○ /in-home-diagnostics                         24.4 kB         172 kB
+├ ○ /in-home-pet-euthanasia                      14.6 kB         162 kB
+├ ● /locations/[city]                              161 B         103 kB
+├   ├ /locations/richmond
+├   ├ /locations/sugar-land
+├   ├ /locations/missouri-city
+├   └ [+6 more paths]
+├ ○ /mobile-vet-cypress-tx                         193 B         106 kB
+├ ○ /mobile-vet-fulshear-tx                        193 B         106 kB
+├ ○ /mobile-vet-houston-tx                         193 B         106 kB
+├ ○ /mobile-vet-katy-tx                            193 B         106 kB
+├ ○ /mobile-vet-missouri-city-tx                   193 B         106 kB
+├ ○ /mobile-vet-richmond-tx                        193 B         106 kB
+├ ○ /mobile-vet-rosenberg-tx                       193 B         106 kB
+├ ○ /mobile-vet-stafford-tx                        193 B         106 kB
+├ ○ /mobile-vet-sugar-land-tx                      193 B         106 kB
+├ ○ /payment-options                              1.1 kB         109 kB
+├ ○ /privacy-policy                                161 B         103 kB
+├ ○ /robots.txt                                    161 B         103 kB
+├ ○ /senior-geriatric-care                       12.9 kB         160 kB
+├ ○ /service-areas                                 168 B         106 kB
+├ ○ /sick-pet-medical-care                         15 kB         162 kB
+├ ○ /sitemap.xml                                   161 B         103 kB
+├ ○ /terms                                         161 B         103 kB
+└ ○ /wellness-preventive-care                    12.6 kB         160 kB
++ First Load JS shared by all                     103 kB
+  ├ chunks/1255-dc3ddf72a1dc71a7.js              46.6 kB
+  ├ chunks/4bd1b696-f785427dddbba9fb.js          54.2 kB
+  └ other shared chunks (total)                  2.08 kB
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

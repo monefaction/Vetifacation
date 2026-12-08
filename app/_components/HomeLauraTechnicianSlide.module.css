@@ -1,0 +1,278 @@
+.frame {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 49%) minmax(0, 51%);
+  width: 100%;
+  min-height: 640px;
+  isolation: isolate;
+  overflow: hidden;
+  color: #073e41;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fffaf4 url('/technicians/01_clean_background_desktop.webp') center center / cover no-repeat;
+}
+
+.left { position: relative; min-width: 0; min-height: 640px; }
+.heading {
+  position: absolute;
+  z-index: 3;
+  top: 19%;
+  left: 7%;
+  display: flex;
+  flex-direction: column;
+  gap: .12em;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 850;
+  font-style: italic;
+  font-size: clamp(2.1rem, 3.7vw, 3.85rem);
+  line-height: 1.08;
+  letter-spacing: -.055em;
+  text-shadow: 0 2px 8px #fffaf4a6;
+}
+.orange { color: #ed5d15; }
+.mobileIntro, .mobileCta { display: none; }
+.photoWrap {
+  position: absolute;
+  z-index: 2;
+  right: -14%;
+  bottom: -1%;
+  width: 89%;
+  height: 98%;
+  pointer-events: none;
+}
+.photo { object-fit: contain; object-position: center bottom; filter: drop-shadow(0 12px 14px #15393618); }
+.nameplate {
+  position: absolute;
+  z-index: 4;
+  bottom: 24%;
+  left: 6%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: min(285px, 53%);
+  min-height: 76px;
+  padding: 11px 15px;
+  border: 1px solid #fff;
+  border-radius: 999px;
+  background: #fffcf8ef;
+  box-shadow: 0 11px 26px #123e4026;
+  text-align: left;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.nameplate:hover { transform: translateY(-2px); box-shadow: 0 16px 31px #123e4033; }
+.nameplate:focus-visible, .navigation button:focus-visible { outline: 3px solid #ed701f; outline-offset: 3px; }
+.nameIcon { width: 55px; height: 55px; flex-shrink: 0; }
+.nameText { display: flex; flex-direction: column; min-width: 0; }
+.nameText strong { font-family: Arial, Helvetica, sans-serif; font-size: 1.45rem; line-height: 1.1; color: #063f41; }
+.nameText span { margin-top: 4px; font-size: .85rem; font-style: italic; line-height: 1.25; color: #16494a; }
+.decor { position: absolute; left: 1%; bottom: 1%; width: 29%; height: auto; pointer-events: none; opacity: .9; }
+
+.right {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+  padding: 22px clamp(18px, 2.6vw, 40px) 20px clamp(22px, 2.1vw, 34px);
+}
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  width: 100%;
+  min-height: 88px;
+  padding: 10px 15px;
+  border: 1px solid #e6ebeb;
+  border-radius: 999px;
+  background: #fffffff2;
+  box-shadow: 0 6px 20px #193b3b24;
+}
+.previous, .next { display: grid; flex-shrink: 0; place-items: center; width: 53px; height: 53px; border-radius: 50%; }
+.previous { border: 1px solid #ffe8d6; color: #0b5d5a; background: #fffaf4; box-shadow: 0 2px 7px #9a795c24; }
+.next { border: 3px double #f8ffff; background: #04776f; color: white; box-shadow: 0 2px 8px #16655c55; }
+.previous:hover { background: #f3eae2; }
+.next:hover { background: #ed5d15; }
+.navCenter { min-width: 0; text-align: center; }
+.navHeading { font-size: clamp(.7rem, 1.2vw, .94rem); font-weight: 800; letter-spacing: .14em; text-transform: uppercase; line-height: 1.25; }
+.dots { display: flex; justify-content: center; gap: 8px; margin: 5px 0; }
+.dot { width: 10px; height: 10px; border: 0; border-radius: 50%; background: #d8dadd; transition: background .2s ease, width .2s ease; }
+.dotActive { width: 22px; border-radius: 9px; background: #087e76; }
+.counter { font-variant-numeric: tabular-nums; font-size: 1rem; font-weight: 600; letter-spacing: .09em; line-height: 1; }
+.mobileNav { display: none; }
+
+.factList { display: flex; flex: 1; flex-direction: column; justify-content: space-between; min-width: 0; gap: 9px; }
+.fact { position: relative; display: grid; grid-template-columns: 77px minmax(0, 1fr); align-items: center; gap: 16px; padding: 0 2px 10px; }
+.factIcon { width: 75px; height: 75px; object-fit: contain; }
+.factText { margin: 0; color: #142b2d; font-size: clamp(.83rem, 1.05vw, 1.035rem); line-height: 1.42; overflow-wrap: break-word; }
+.factText strong { font-weight: 800; }
+.factDivider { position: absolute; right: 0; bottom: 0; left: 0; height: 1px; background: #d6dad9; }
+.quote { display: grid; grid-template-columns: 78px minmax(0, 1fr); align-items: center; gap: 14px; border-radius: 999px; padding: 14px 18px; background: #ffebd9ee; }
+.quoteIcon { width: 73px; height: 73px; object-fit: contain; }
+.quote blockquote { margin: 0; padding-left: 16px; border-left: 2px solid #f26c21; color: #075054; font-family: Arial, Helvetica, sans-serif; font-size: clamp(.9rem, 1.17vw, 1.25rem); font-style: italic; font-weight: 750; line-height: 1.3; }
+
+@media (min-width: 1024px) and (max-width: 1250px) {
+  .frame { min-height: 690px; grid-template-columns: 46% 54%; }
+  .left { min-height: 690px; }
+  .heading { font-size: clamp(2.1rem, 3.5vw, 3rem); }
+  .nameplate { width: min(245px, 62%); padding: 9px; }
+  .nameIcon { width: 46px; height: 46px; }
+  .right { padding: 20px 20px 18px 16px; }
+  .fact { grid-template-columns: 63px minmax(0, 1fr); gap: 11px; }
+  .factIcon { width: 60px; height: 60px; }
+  .quote { grid-template-columns: 58px minmax(0, 1fr); gap: 10px; padding: 12px 14px; }
+  .quoteIcon { width: 58px; height: 58px; }
+}
+
+@media (max-width: 1023px) {
+  .frame { display: flex; flex-direction: column; min-height: 0; background: #fffaf4 url('/technicians/01_clean_background_mobile.webp') center top / 100% auto no-repeat; }
+  .left { min-height: clamp(490px, 66vw, 680px); }
+  .mobileNav { position: relative; z-index: 8; display: block; width: min(590px, calc(100% - 34px)); margin: 18px auto 0; }
+  .desktopNav { display: none; }
+  .heading { top: 21%; left: 7%; font-size: clamp(2.6rem, 6.7vw, 4.25rem); }
+  .photoWrap { right: 2%; width: 70%; height: 78%; bottom: 0; }
+  .nameplate { bottom: 12%; width: min(280px, 49%); }
+  .right { padding: 22px clamp(18px, 5vw, 54px) 30px; background: #fffaf4f4; }
+  .factList { max-width: 730px; width: 100%; margin: 0 auto; gap: 13px; }
+  .fact { grid-template-columns: 77px minmax(0, 1fr); gap: 18px; padding: 9px 2px 18px; }
+  .factText { font-size: clamp(.96rem, 1.85vw, 1.12rem); }
+  .quote { margin-top: 5px; }
+  .quote blockquote { font-size: clamp(1.04rem, 2vw, 1.3rem); }
+}
+
+@media (max-width: 639px) {
+  .left { min-height: clamp(485px, 137vw, 600px); }
+  .mobileNav { width: calc(100% - 24px); margin-top: 11px; }
+  .navigation { gap: 5px; min-height: 68px; padding: 7px 9px; }
+  .previous, .next { width: 43px; height: 43px; }
+  .navHeading { font-size: clamp(.55rem, 2.7vw, .8rem); letter-spacing: .1em; }
+  .dots { gap: 6px; margin: 4px 0; }
+  .dot { width: 8px; height: 8px; }
+  .dotActive { width: 18px; }
+  .counter { font-size: .85rem; }
+  .heading { top: 22%; left: 5.5%; font-size: clamp(2.05rem, 8.8vw, 3.3rem); max-width: 68%; }
+  .photoWrap { right: -11%; width: 90%; height: 73%; }
+  .nameplate { bottom: 7%; left: 5%; width: min(225px, 58%); gap: 7px; min-height: 64px; padding: 8px 11px; }
+  .nameIcon { width: 42px; height: 42px; }
+  .nameText strong { font-size: 1.2rem; }
+  .nameText span { font-size: .72rem; }
+  .decor { width: 35%; bottom: 1%; }
+  .right { padding: 15px 13px 24px; }
+  .factList { gap: 6px; }
+  .fact { grid-template-columns: 52px minmax(0, 1fr); gap: 10px; padding: 9px 1px 15px; align-items: start; }
+  .factIcon { width: 50px; height: 50px; }
+  .factText { font-size: .88rem; line-height: 1.53; }
+  .quote { grid-template-columns: 51px minmax(0, 1fr); gap: 6px; padding: 13px 11px; border-radius: 22px; }
+  .quoteIcon { width: 49px; height: 49px; }
+  .quote blockquote { padding-left: 9px; font-size: .95rem; line-height: 1.35; }
+}
+
+@media (max-width: 355px) {
+  .heading { font-size: 1.85rem; }
+  .photoWrap { right: -14%; }
+  .nameplate { width: 61%; }
+  .factText { font-size: .83rem; }
+  .right { padding-right: 10px; padding-left: 10px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nameplate, .dot { transition: none; }
+}
+
+/* Laura mobile: cover is a slide, not a tall desktop-biography layout.
+   The full bio and experience cards live in the mobile profile dialog. */
+@media (max-width: 639px) {
+  .frame {
+    background-color: #fffaf4;
+    background-size: cover;
+    background-position: center top;
+  }
+  .left { min-height: clamp(650px, 181vw, 760px); }
+  .mobileNav { width: calc(100% - 22px); margin-top: 12px; }
+  .heading { display: none; }
+  .mobileIntro {
+    position: absolute;
+    z-index: 4;
+    top: 115px;
+    right: 13px;
+    left: 13px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+    pointer-events: none;
+  }
+  .mobileEyebrow {
+    margin: 0 0 4px;
+    color: #11575a;
+    font: 800 10px/1.4 Arial, Helvetica, sans-serif;
+    letter-spacing: .21em;
+    text-transform: uppercase;
+  }
+  .mobileHeading {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin: 0;
+    color: #073f41;
+    font: italic 700 clamp(1.82rem, 8vw, 2.7rem)/1.07 var(--vet-font-editorial), Georgia, 'Times New Roman', serif;
+    letter-spacing: -.052em;
+  }
+  .mobileHeading span:last-child { color: #e65e20; }
+  .mobileSupport {
+    max-width: 335px;
+    margin: 2px auto 0;
+    color: #173b3e;
+    font: 500 clamp(.88rem, 3.8vw, 1.01rem)/1.38 Arial, Helvetica, sans-serif;
+  }
+  .photoWrap {
+    right: -2%;
+    bottom: -1%;
+    width: 100%;
+    height: 57%;
+  }
+  .photo { object-position: center bottom; }
+  .nameplate {
+    left: 12px;
+    bottom: 14px;
+    width: calc(100% - 24px);
+    max-width: none;
+    min-height: 77px;
+    gap: 11px;
+    padding: 9px 11px;
+    box-shadow: 0 12px 28px rgba(0, 51, 54, .23);
+  }
+  .nameIcon { width: 50px; height: 50px; }
+  .nameText { flex: 1; }
+  .nameText strong {
+    font: 700 clamp(1.55rem, 6.2vw, 2rem)/1.05 Georgia, 'Times New Roman', serif;
+  }
+  .nameText span { font: italic 500 .89rem/1.3 Arial, Helvetica, sans-serif; }
+  .mobileCta {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    color: white;
+    background: #e65e20;
+    box-shadow: 0 4px 12px rgba(230, 94, 32, .2);
+  }
+  .decor { display: none; }
+  /* The complete bio is opened with the Laura profile card on phones. */
+  .right { display: none; }
+}
+
+@media (max-width: 355px) {
+  .left { min-height: 635px; }
+  .mobileIntro { top: 108px; }
+  .mobileHeading { font-size: 1.72rem; }
+  .mobileSupport { font-size: .86rem; }
+  .photoWrap { height: 57%; }
+  .nameplate { min-height: 68px; }
+  .nameIcon { width: 43px; height: 43px; }
+  .mobileCta { width: 40px; height: 40px; }
+}

@@ -1,0 +1,12 @@
+(node:108) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+> vetifaction@0.4.0 security:audit:full
+> node scripts/security/verify-audit.mjs full
+
+(node:121) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Next.js: 15.5.28 | PostCSS: 8.5.31 | Next PostCSS: 8.5.31 | Selector: 7.1.6 | Tailwind: 3.4.19
+PASS: package tree is installed and vulnerable PostCSS/selector versions are absent from the lockfile.
+Audit scope: full | Total: 0 (critical=0, high=0, moderate=0, low=0)
+PASS: full audit reports zero vulnerabilities.

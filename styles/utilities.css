@@ -1,0 +1,45 @@
+.section-space {
+  padding-block: var(--section-space);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.focus-ring:focus-visible,
+.focus-ring:focus-within {
+  outline: 2px solid var(--vet-rich-teal);
+  outline-offset: 2px;
+}
+
+.surface-card {
+  border-radius: var(--radius-card);
+  border: 1px solid rgba(18, 63, 67, 0.1);
+  background: var(--vet-white);
+  box-shadow: var(--shadow-card);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: rgba(88, 200, 196, 0.2);
+  padding: 0.32rem 0.9rem;
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: 0.76rem;
+  line-height: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--vet-rich-teal);
+}
+
+.vet-grid-dots {
+  background-image: radial-gradient(rgba(53, 184, 174, 0.19) 1.5px, transparent 1.5px);
+  background-size: 22px 22px;
+}
+
+.vet-organic-shadow {
+  box-shadow: 0 28px 70px rgba(18, 63, 61, 0.18);
+}

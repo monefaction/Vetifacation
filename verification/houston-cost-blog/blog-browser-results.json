@@ -1,0 +1,41 @@
+{
+  "results": [
+    {
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "imagesLoaded": true,
+      "faqToggle": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "imagesLoaded": true,
+      "faqToggle": true,
+      "errors": []
+    },
+    {
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "imagesLoaded": true,
+      "faqToggle": true,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "imagesLoaded": true,
+      "faqToggle": true,
+      "errors": []
+    }
+  ],
+  "listing": true,
+  "category": true,
+  "search": true,
+  "sitemap": true,
+  "paymentFAQsPreserved": true
+}

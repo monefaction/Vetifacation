@@ -1,0 +1,59 @@
+PASS 01 Dog Care keyword includes dog
+PASS 02 Dog Care keyword includes puppy
+PASS 03 Cat Care keyword includes cat
+PASS 04 Cat Care keyword includes kitten
+PASS 05 Cat Care keyword excludes education/medication false positive
+PASS 06 Ordinary substring search still works for quality-of-life
+PASS 07 Multiword trimmed query still works
+PASS 08 Search and category combine
+PASS 09 Bad category produces zero not all
+PASS 10 Featured excluded from latest grid
+PASS 11 Grid starts with six regular articles
+PASS 12 Load more shows first six plus next six
+PASS 13 Load more never duplicates posts
+PASS 14 Numbered page 2 works
+PASS 15 Invalid page 100 is not valid
+PASS 16 Invalid take rejected
+PASS 17 Expanded URL preserves active filters
+PASS 18 Paged URL preserves active filters
+PASS 19 Blog order hero/categories/featured/latest/sidebar
+PASS 20 Blog sidebar renders once
+PASS 21 Search GET preserves filters
+PASS 22 Sidebar search GET preserves filters
+PASS 23 Newsletter does not claim unconfigured subscription
+PASS 24 Recent articles only use provided published array
+PASS 25 Popular category counts derive from published data
+PASS 26 No fabricated article titles/dates/counts
+PASS 27 Visual fallback explicitly links to services, never fake /blog posts
+PASS 28 No fallback appears on filtered empty result
+PASS 29 Six genuine care services represented as empty-state
+PASS 30 Empty-state care image files all exist
+PASS 31 Screenshot user-supplied hero image assets retained
+PASS 32 User-supplied featured artwork retained
+PASS 33 User category icons all exist
+PASS 34 All 8 visual category cards defined
+PASS 35 Only six canonical category routes preserved
+PASS 36 Dog/cat cards keyword searches not fake category pages
+PASS 37 Category landing indexable only when has published content and no filters
+PASS 38 Filtered category variants canonicalize to real base
+PASS 39 No old !sort bug
+PASS 40 Orange CTA uses existing Vetifaction dog-cat photo
+PASS 41 CTA preserves canonical booking configuration
+PASS 42 CTA retains services and contact links
+PASS 43 CTA responsive CSS
+PASS 44 Latest cards responsive 3->2 across desktop/mobile
+PASS 45 Responsive sidebar 2->1 mobile
+PASS 46 Publish-only array still empty
+PASS 47 No CMS or database integration invented
+PASS 48 Actual URL forms preserve GET semantics
+PASS 49 Search filter form includes sorting and category
+PASS 50 Numbered pagination present
+PASS 51 TS/TSX syntax parses app/blog/page.tsx
+PASS 52 TS/TSX syntax parses app/blog/category/[slug]/page.tsx
+PASS 53 TS/TSX syntax parses app/blog/_components/BlogGrid.tsx
+PASS 54 TS/TSX syntax parses app/blog/_components/BlogFinalCTA.tsx
+PASS 55 TS/TSX syntax parses lib/blog/get-posts.ts
+
+55/55 blog full-page focused checks passed. Runtime Next.js tests require npm dependencies.
+(node:13) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

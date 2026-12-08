@@ -1,0 +1,38 @@
+[
+  {
+    "width": 320,
+    "status": 200,
+    "images": 4,
+    "FAQs": 7,
+    "noindex": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "status": 200,
+    "images": 4,
+    "FAQs": 7,
+    "noindex": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "status": 200,
+    "images": 4,
+    "FAQs": 7,
+    "noindex": true,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "status": 200,
+    "images": 4,
+    "FAQs": 7,
+    "noindex": true,
+    "overflow": false,
+    "errors": []
+  }
+]

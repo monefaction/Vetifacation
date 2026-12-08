@@ -1,0 +1,65 @@
+/* Keep Cherry's official widget in normal document flow. The old 540px/670px
+   minimum heights left an empty panel when the provider rendered less content
+   or when a third-party request failed. Never constrain the widget's height. */
+.widget {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.mount {
+  width: 100%;
+  min-width: 0;
+}
+
+/* If the provider cannot mount, hide its incomplete DOM rather than leaving
+   a blank widget shell. The mount stays in the DOM for late provider updates. */
+.mountUnavailable {
+  display: none;
+}
+
+.status {
+  margin: 12px 0 0;
+  padding: 14px 16px;
+  border: 1px solid #e3e9df;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #234d47;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.status a {
+  color: #0e6b69;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Cherry's default widget layout may reserve room for its optional hero
+   image and use viewport-wide cards. Scope responsive layout rules to Cherry's
+   calculator only, without changing its controls, calls or internal content. */
+.mount :global(#widget-layout) {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  padding: 0;
+  gap: 0;
+}
+
+.mount :global(#widgets-container) {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  padding: clamp(12px, 2vw, 24px);
+}
+
+.mount input {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.mount h2 {
+  font-size: clamp(22px, 2.2vw, 30px);
+  line-height: 1.25;
+}

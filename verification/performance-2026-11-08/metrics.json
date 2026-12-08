@@ -1,0 +1,38 @@
+{
+  "baseline": {
+    "mobile": {
+      "score": 73,
+      "LCP_seconds": 4.029,
+      "FCP_seconds": 1.746,
+      "CLS": 0,
+      "TBT_ms": 526.1,
+      "SpeedIndex_seconds": 2.066
+    },
+    "desktop": {
+      "score": 80,
+      "LCP_seconds": 1.043,
+      "FCP_seconds": 0.427,
+      "CLS": 0.3989,
+      "TBT_ms": 36.6,
+      "SpeedIndex_seconds": 0.761
+    }
+  },
+  "complete": {
+    "mobile": {
+      "score": 88,
+      "LCP_seconds": 3.712,
+      "FCP_seconds": 1.886,
+      "CLS": 0,
+      "TBT_ms": 79.5,
+      "SpeedIndex_seconds": 1.886
+    },
+    "desktop": {
+      "score": 99,
+      "LCP_seconds": 0.934,
+      "FCP_seconds": 0.49,
+      "CLS": 0,
+      "TBT_ms": 42.5,
+      "SpeedIndex_seconds": 0.604
+    }
+  }
+}

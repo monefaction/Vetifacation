@@ -1,0 +1,128 @@
+[
+  {
+    "route": "/",
+    "width": 320,
+    "cards": 2,
+    "images": true,
+    "overflow": false,
+    "bio": true,
+    "errors": []
+  },
+  {
+    "route": "/",
+    "width": 375,
+    "cards": 2,
+    "images": true,
+    "overflow": false,
+    "bio": true,
+    "errors": []
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "cards": 2,
+    "images": true,
+    "overflow": false,
+    "bio": true,
+    "errors": []
+  },
+  {
+    "route": "/",
+    "width": 430,
+    "cards": 2,
+    "images": true,
+    "overflow": false,
+    "bio": true,
+    "errors": []
+  },
+  {
+    "route": "/",
+    "width": 768,
+    "cards": 2,
+    "images": true,
+    "overflow": false,
+    "bio": true,
+    "errors": []
+  },
+  {
+    "route": "/",
+    "width": 1024,
+    "cards": 2,
+    "images": true,
+    "overflow": false,
+    "bio": true,
+    "errors": []
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "cards": 2,
+    "images": true,
+    "overflow": false,
+    "bio": true,
+    "errors": []
+  },
+  {
+    "route": "/about",
+    "width": 320,
+    "cards": 2,
+    "images": true,
+    "overflow": false,
+    "bio": true,
+    "errors": []
+  },
+  {
+    "route": "/about",
+    "width": 375,
+    "cards": 2,
+    "images": true,
+    "overflow": false,
+    "bio": true,
+    "errors": []
+  },
+  {
+    "route": "/about",
+    "width": 390,
+    "cards": 2,
+    "images": true,
+    "overflow": false,
+    "bio": true,
+    "errors": []
+  },
+  {
+    "route": "/about",
+    "width": 430,
+    "cards": 2,
+    "images": true,
+    "overflow": false,
+    "bio": true,
+    "errors": []
+  },
+  {
+    "route": "/about",
+    "width": 768,
+    "cards": 2,
+    "images": true,
+    "overflow": false,
+    "bio": true,
+    "errors": []
+  },
+  {
+    "route": "/about",
+    "width": 1024,
+    "cards": 2,
+    "images": true,
+    "overflow": false,
+    "bio": true,
+    "errors": []
+  },
+  {
+    "route": "/about",
+    "width": 1440,
+    "cards": 2,
+    "images": true,
+    "overflow": false,
+    "bio": true,
+    "errors": []
+  }
+]
